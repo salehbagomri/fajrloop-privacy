@@ -3,22 +3,22 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="معايير سلامة الأطفال لتطبيق كويك شات - Child Safety Standards for QuickChat App">
+    <meta name="description" content="معايير سلامة الأطفال لتطبيق حلقة الفجر - Child Safety Standards for FajrLoop App">
     <meta name="author" content="Saleh Bagomri">
-    <title>معايير سلامة الأطفال - كويك شات | Child Safety Standards - QuickChat</title>
+    <title>معايير سلامة الأطفال - حلقة الفجر | Child Safety Standards - FajrLoop</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@300;400;500;600;700&display=swap" rel="stylesheet">
     <style>
         :root {
-            --primary-color: #075E54;
-            --secondary-color: #54656f;
-            --accent-color: #128C7E;
-            --accent-hover: #075E54;
-            --border-color: #e2e8f0;
-            --bg-color: #f4f7f6;
-            --surface-color: #ffffff;
-            --text-color: #111b21;
+            --primary-color: #FFD700; /* Gold */
+            --secondary-color: #B0B0C5;
+            --accent-color: #A855F7;
+            --accent-hover: #8B5CF6;
+            --border-color: #1E293B;
+            --bg-color: #07071B;
+            --surface-color: #131B2A;
+            --text-color: #FFFFFF;
             --sidebar-width: 240px;
         }
         * { margin: 0; padding: 0; box-sizing: border-box; }
@@ -43,7 +43,7 @@
         .header-title p { font-size: 14px; color: var(--secondary-color); }
         .language-toggle {
             display: inline-flex;
-            background: #e9ebea;
+            background: #1e293b;
             border: 1px solid var(--border-color);
             border-radius: 6px;
             padding: 3px;
@@ -64,7 +64,7 @@
         .language-toggle button.active {
             background: var(--surface-color);
             color: var(--primary-color);
-            box-shadow: 0 1px 3px rgba(0,0,0,0.08);
+            box-shadow: 0 1px 3px rgba(0,0,0,0.3);
         }
         .main-layout { display: flex; gap: 48px; }
         .sidebar { width: var(--sidebar-width); position: sticky; top: 40px; height: fit-content; flex-shrink: 0; }
@@ -90,8 +90,8 @@
             text-align: left;
         }
         .sidebar-nav a:hover { color: var(--primary-color); }
-        .sidebar-nav a.active { color: var(--accent-color); border-right-color: var(--accent-color); font-weight: 600; }
-        [dir="ltr"] .sidebar-nav a.active { border-left-color: var(--accent-color); }
+        .sidebar-nav a.active { color: var(--primary-color); border-right-color: var(--primary-color); font-weight: 600; }
+        [dir="ltr"] .sidebar-nav a.active { border-left-color: var(--primary-color); }
         .content-area { flex-grow: 1; max-width: 780px; }
         .section { margin-bottom: 56px; scroll-margin-top: 40px; }
         .section h2 {
@@ -103,33 +103,33 @@
             padding-bottom: 8px;
         }
         .section h3 { font-size: 15px; font-weight: 600; color: var(--primary-color); margin: 24px 0 10px; }
-        .section p { margin-bottom: 16px; font-size: 14px; color: var(--text-color); text-align: justify; }
+        .section p { margin-bottom: 16px; font-size: 14px; color: var(--secondary-color); text-align: justify; }
         .section ul { list-style: none; margin-bottom: 20px; }
         .section ul li {
             font-size: 14px;
             margin-bottom: 10px;
-            color: var(--text-color);
+            color: var(--secondary-color);
             position: relative;
             padding-right: 18px;
         }
         [dir="ltr"] .section ul li { padding-right: 0; padding-left: 18px; }
-        .section ul li::before { content: "•"; color: var(--accent-color); position: absolute; right: 0; top: 0; font-weight: bold; }
+        .section ul li::before { content: "•"; color: var(--primary-color); position: absolute; right: 0; top: 0; font-weight: bold; }
         [dir="ltr"] .section ul li::before { right: auto; left: 0; }
-        .section ul li strong { color: var(--primary-color); }
-        .callout-box { background: #fafafa; border: 1px solid var(--border-color); border-radius: 8px; padding: 24px; margin: 24px 0; }
+        .section ul li strong { color: var(--text-color); }
+        .callout-box { background: var(--surface-color); border: 1px solid var(--border-color); border-radius: 8px; padding: 24px; margin: 24px 0; }
         .callout-box h3 { margin-top: 0; font-size: 14px; font-weight: 600; color: var(--primary-color); margin-bottom: 12px; }
         .callout-box ul { margin-bottom: 0; }
-        .callout-box p { font-size: 14px; color: var(--text-color); margin-bottom: 12px; }
+        .callout-box p { font-size: 14px; color: var(--secondary-color); margin-bottom: 12px; }
         .callout-box p:last-child { margin-bottom: 0; }
         .contact-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px; margin-top: 20px; }
-        .contact-item { background: #fafafa; border: 1px solid var(--border-color); border-radius: 8px; padding: 16px; }
+        .contact-item { background: var(--surface-color); border: 1px solid var(--border-color); border-radius: 8px; padding: 16px; }
         .contact-item-label { font-size: 11px; font-weight: 600; text-transform: uppercase; color: var(--secondary-color); margin-bottom: 6px; letter-spacing: 0.5px; }
         .contact-item-value { font-size: 14px; color: var(--primary-color); font-weight: 500; word-break: break-all; }
-        .contact-item-value a { color: var(--accent-color); text-decoration: none; }
+        .contact-item-value a { color: var(--primary-color); text-decoration: none; }
         .contact-item-value a:hover { text-decoration: underline; }
         .footer { border-top: 1px solid var(--border-color); padding: 40px 0; margin-top: 80px; text-align: center; font-size: 13px; color: var(--secondary-color); }
         .footer p { margin-bottom: 6px; }
-        .footer a { color: var(--accent-color); text-decoration: none; }
+        .footer a { color: var(--primary-color); text-decoration: none; }
         .footer a:hover { text-decoration: underline; }
         .en { display: none; }
         @media (max-width: 768px) {
@@ -161,7 +161,7 @@
             .sidebar-nav::-webkit-scrollbar { display: none; }
             .sidebar-nav a { border-right: none; border-bottom: 2px solid transparent; margin-right: 0; padding: 6px 14px; white-space: nowrap; text-align: center; font-size: 13px; }
             [dir="ltr"] .sidebar-nav a { border-left: none; margin-left: 0; text-align: center; }
-            .sidebar-nav a.active { border-right-color: transparent; border-bottom-color: var(--accent-color); }
+            .sidebar-nav a.active { border-right-color: transparent; border-bottom-color: var(--primary-color); }
             .section { scroll-margin-top: 72px; }
         }
     </style>
@@ -170,14 +170,14 @@
     <div class="layout-wrapper">
         <div class="header">
             <div class="header-title" id="arabicHeaderTitle">
-                <h1>كويك شات</h1>
-                <p>تطبيق المراسلة المباشرة لواتساب — معايير سلامة الأطفال</p>
-                <p style="font-size: 12px; margin-top: 6px; color: var(--secondary-color);">آخر تحديث: يونيو 2026</p>
+                <h1>حلقة الفجر</h1>
+                <p>معايير سلامة وحماية الأطفال — Child Safety Standards</p>
+                <p style="font-size: 12px; margin-top: 6px; color: var(--secondary-color);">آخر تحديث: يوليو 2026</p>
             </div>
             <div class="header-title en" id="englishHeaderTitle">
-                <h1>QuickChat</h1>
-                <p>Direct WhatsApp Messenger — Child Safety Standards</p>
-                <p style="font-size: 12px; margin-top: 6px; color: var(--secondary-color);">Last Updated: June 2026</p>
+                <h1>FajrLoop</h1>
+                <p>Child Safety & Protection Standards</p>
+                <p style="font-size: 12px; margin-top: 6px; color: var(--secondary-color);">Last Updated: July 2026</p>
             </div>
             <div class="language-toggle">
                 <button id="btnArabic" class="active" onclick="showArabic()">العربية</button>
@@ -188,93 +188,73 @@
         <div class="main-layout">
             <aside class="sidebar" id="arabicSidebar">
                 <nav class="sidebar-nav">
-                    <a href="#ar-intro" class="active">المقدمة</a>
-                    <a href="#ar-nature">طبيعة التطبيق والخصوصية</a>
-                    <a href="#ar-commitments">التزامات حماية الأطفال</a>
-                    <a href="#ar-compliance">الامتثال للقوانين</a>
-                    <a href="#ar-responsibility">المسؤولية وإخلاء الطرف</a>
-                    <a href="#ar-contact">الاتصال بنا</a>
+                    <a href="#ar-overview" class="active">التزامنا العام</a>
+                    <a href="#ar-age-limit">العمر القانوني للمستخدم</a>
+                    <a href="#ar-safety-comm">سلامة الاتصالات</a>
+                    <a href="#ar-parental-ctrl">إرشادات أولياء الأمور</a>
+                    <a href="#ar-reports">الإبلاغ والدعم</a>
                 </nav>
             </aside>
 
             <aside class="sidebar en" id="englishSidebar">
                 <nav class="sidebar-nav">
-                    <a href="#en-intro">Introduction</a>
-                    <a href="#en-nature">App Nature & Privacy</a>
-                    <a href="#en-commitments">Safety Commitments</a>
-                    <a href="#en-compliance">Legal Compliance</a>
-                    <a href="#en-responsibility">Responsibility Disclaimer</a>
-                    <a href="#en-contact">Contact Us</a>
+                    <a href="#en-overview">General Commitment</a>
+                    <a href="#en-age-limit">Age Thresholds</a>
+                    <a href="#en-safety-comm">Safe Communication</a>
+                    <a href="#en-parental-ctrl">Parental Guidance</a>
+                    <a href="#en-reports">Reporting & Abuse</a>
                 </nav>
             </aside>
 
             <div class="content-area">
                 <!-- Arabic Version -->
                 <div class="content ar" id="arabicContent">
-                    <div class="section" id="ar-intro">
-                        <h2>المقدمة</h2>
-                        <p>نحن في <strong>كويك شات (QuickChat)</strong> نلتزم التزاماً كاملاً بتوفير بيئة آمنة لجميع المستخدمين والامتثال للمعايير الأخلاقية والقانونية لحماية الأطفال وسلامتهم عبر الإنترنت. توضح هذه الصفحة معاييرنا وكيف تم تصميم التطبيق تقنياً لضمان عدم وجود أي تهديدات أو محتوى ضار بالأطفال.</p>
+                    <div class="section" id="ar-overview">
+                        <h2>التزامنا العام تجاه الأطفال والقاصرين</h2>
+                        <p>نحن في تطبيق حلقة الفجر (FajrLoop) نلتزم التزاماً كاملاً بتهيئة بيئة رقمية آمنة خالية من أي ضرر مادي أو معنوي قد يلحق بالقاصرين أو الأطفال. تصميم التطبيق مبني بالكامل على غايات عبادية وشريفة، وجميع الإعدادات مقيدة بشروط سلوكية صارمة لمنع أي شكل من أشكال الاستغلال أو المضايقة.</p>
                     </div>
 
-                    <div class="section" id="ar-nature">
-                        <h2>طبيعة التطبيق والخصوصية المحلية</h2>
-                        <p>تطبيق كويك شات هو أداة مساعدة (Utility Tool) لفتح تطبيق واتساب الخارجي مباشرة دون حفظ الأرقام، وليس شبكة اجتماعية أو منصة لمشاركة المحتوى:</p>
-                        <div class="callout-box">
-                            <ul>
-                                <li><strong>لا تواصل بين المستخدمين:</strong> لا يمكن للمستخدمين التفاعل أو التواصل مع بعضهم البعض داخل تطبيق كويك شات.</li>
-                                <li><strong>لا يوجد محتوى ينشئه المستخدم:</strong> لا يحتوي التطبيق على ميزات لنشر النصوص، أو رفع الصور، أو مشاركة الفيديوهات أو الوسائط.</li>
-                                <li><strong>لا تخزين سحابي:</strong> جميع تفضيلات التطبيق وسجلات الأرقام تظل محفوظة محلياً على جهاز المستخدم فقط ولا تُرفع إلى أي خادم خارجي.</li>
-                                <li><strong>لا حسابات أو ملفات شخصية:</strong> لا توجد أي ميزة لإنشاء حسابات مستخدمين أو ملفات تعريفية عامة.</li>
-                            </ul>
-                        </div>
-                    </div>
-
-                    <div class="section" id="ar-commitments">
-                        <h2>التزاماتنا بحماية الأطفال</h2>
+                    <div class="section" id="ar-age-limit">
+                        <h2>العمر القانوني للمستخدم</h2>
+                        <p>تطبيق حلقة الفجر مخصص للمسلمين المكلفين بالصلاة:</p>
                         <ul>
-                            <li><strong>عدم استهداف القاصرين:</strong> تطبيق كويك شات أداة عامة ومحايدة، وليس مصمماً أو موجهاً لجذب الأطفال أو القاصرين دون سن 13 عاماً.</li>
-                            <li><strong>خالٍ من المحتوى الضار:</strong> لا يعرض التطبيق أي إعلانات، أو روابط خارجية مشبوهة، أو وسائط غير أخلاقية، ما يجعله آمناً تماماً للاستخدام العائلي.</li>
-                            <li><strong>حظر المحتوى غير المصرّح به:</strong> نظراً لأن التطبيق لا يملك أي منصة تواصل أو دردشة، فإنه لا توجد فرصة لنشر محتوى ينطوي على استغلال الأطفال أو إيذائهم.</li>
+                            <li>الحد الأدنى لاستخدام التطبيق بموجب سياسات المتجر هو <strong>13 عاماً</strong>.</li>
+                            <li>إذا كان عمر المستخدم أقل من 13 عاماً، يجب أن يتم استخدام التطبيق تحت إشراف مباشر وكامل من أحد الوالدين أو ولي الأمر الشرعي.</li>
+                            <li>نحن لا نجمع أي بيانات تعريف خاصة بالأطفال ولا نوجه أي إعلانات أو محتويات ترويجية للقصّر.</li>
                         </ul>
                     </div>
 
-                    <div class="section" id="ar-compliance">
-                        <h2>الامتثال للقوانين والأنظمة</h2>
-                        <p>يلتزم تطبيق كويك شات بالقوانين واللوائح الدولية المعتمدة لحماية الأطفال وخصوصيتهم على الإنترنت، ومنها:</p>
+                    <div class="section" id="ar-safety-comm">
+                        <h2>سلامة الاتصالات والتفاعل داخل الحلقات</h2>
+                        <p>بما أن التطبيق يتيح للأعضاء التفاعل عبر الدردشة والاتصال التنبيهي، فقد اتخذنا تدابير السلامة التالية لحماية القصر:</p>
                         <ul>
-                            <li>قانون حماية خصوصية الأطفال على الإنترنت (COPPA).</li>
-                            <li>المبادئ العامة لحماية البيانات (GDPR).</li>
-                            <li>قوانين مكافحة الاعتداء الجنسي على الأطفال واستغلالهم عبر الإنترنت (CSAE).</li>
+                            <li><strong>حلقات مغلقة بكلمة مرور:</strong> لا يمكن لأي مستخدم الانضمام لحلقتك إلا بمشاركة كود الحلقة السري معهم يدوياً. هذا يمنع دخول الغرباء أو الاحتكاك غير المرغوب به.</li>
+                            <li><strong>الرقابة على المحتوى:</strong> نمنع بشكل تام تبادل أي روابط مشبوهة، صور غير محتشمة، أو نصوص بذيئة داخل دردشات الحلقات.</li>
+                            <li><strong>سهولة المغادرة:</strong> يستطيع أي قاصر الخروج فوراً من أي حلقة يشعر فيها بعدم الارتياح بنقرة زر واحدة.</li>
                         </ul>
                     </div>
 
-                    <div class="section" id="ar-responsibility">
-                        <h2>المسؤولية وإخلاء الطرف</h2>
-                        <div class="callout-box">
-                            <p><strong>تنبيه هام:</strong> تطبيق كويك شات هو مجرد أداة لتوليد روابط المراسلة وتوجيهك لفتح محادثة واتساب الرسمية. تحدث جميع المحادثات وتناقل الرسائل والوسائط بالكامل داخل تطبيق <strong>WhatsApp</strong> الخارجي الرسمي.</p>
-                            <p>تخضع الدردشات لسياسات السلامة والخصوصية والأمان المطبقة من قبل شركة <strong>WhatsApp LLC</strong>. للإبلاغ عن أي محتوى ضار أو إزعاج داخل محادثة واتساب، يرجى استخدام أدوات الإبلاغ المدمجة في تطبيق واتساب نفسه أو مراجعة <a href="https://faq.whatsapp.com/" target="_blank">مركز مساعدة واتساب الرسمي</a>.</p>
-                        </div>
+                    <div class="section" id="ar-parental-ctrl">
+                        <h2>إرشادات وتوجيهات أولياء الأمور</h2>
+                        <p>نوصي الآباء وأولياء الأمور باتباع الإجراءات التالية لضمان سلامة أبنائهم:</p>
+                        <ul>
+                            <li>التأكد من أن الأبناء ينضمون لحلقات عائلية أو حلقات أصدقاء معروفين لديهم في الواقع فقط (مثل زملاء المدرسة أو جيران الحي).</li>
+                            <li>مراجعة قائمة الأعضاء بانتظام في حلقة الابن للتأكد من خلوها من أي حسابات مجهولة.</li>
+                            <li>التوجيه السلوكي للأبناء حول كيفية التعامل بأدب ووقار في المحادثات المشتركة.</li>
+                        </ul>
                     </div>
 
-                    <div class="section" id="ar-contact">
-                        <h2>الاتصال بنا</h2>
-                        <p>لأي استفسار أو شكوى بخصوص الخصوصية، يُرجى التواصل معنا عبر القنوات التالية:</p>
+                    <div class="section" id="ar-reports">
+                        <h2>الإبلاغ عن الإساءة والتعامل مع المخالفات</h2>
+                        <p>نحن نتبع سياسة صفرية (Zero Tolerance) تجاه أي سلوك يعرض القصر أو الأطفال للخطر:</p>
+                        <ul>
+                            <li>سيتم حظر وحذف أي حساب يقوم بإرسال رسائل مضايقة، إزعاج، أو محتوى غير لائق فوراً وبدون إنذار.</li>
+                            <li>إذا لاحظت أي نشاط مشبوه أو سلوك غير سليم تجاه طفل، يرجى إرسال تقرير عاجل يتضمن اسم المستخدم واللقطة عبر بريدنا الإلكتروني:</li>
+                        </ul>
                         <div class="contact-grid">
                             <div class="contact-item">
-                                <div class="contact-item-label">البريد الإلكتروني / الدعم الفني</div>
+                                <div class="contact-item-label">بريد البلاغات العاجل</div>
                                 <div class="contact-item-value"><a href="mailto:s.bagomri@gmail.com">s.bagomri@gmail.com</a></div>
-                            </div>
-                            <div class="contact-item">
-                                <div class="contact-item-label">الدعم عبر الواتساب</div>
-                                <div class="contact-item-value"><a href="https://wa.me/967770727055" dir="ltr">+967 770727055</a></div>
-                            </div>
-                            <div class="contact-item">
-                                <div class="contact-item-label">الموقع الإلكتروني</div>
-                                <div class="contact-item-value"><a href="https://www.bagomri.com" target="_blank">www.bagomri.com</a></div>
-                            </div>
-                            <div class="contact-item">
-                                <div class="contact-item-label">العنوان</div>
-                                <div class="contact-item-value">حضرموت، الجمهورية اليمنية</div>
                             </div>
                         </div>
                     </div>
@@ -282,70 +262,52 @@
 
                 <!-- English Version -->
                 <div class="content en" id="englishContent">
-                    <div class="section" id="en-intro">
-                        <h2>Introduction</h2>
-                        <p>At <strong>QuickChat</strong>, we are fully committed to providing a safe environment for all users and complying with ethical and legal standards regarding child safety and online protection. This page explains our standards and how our app is engineered to ensure there are no threats or harmful content facing children.</p>
+                    <div class="section" id="en-overview">
+                        <h2>General Commitment to Child Protection</h2>
+                        <p>At FajrLoop, we are deeply committed to maintaining a safe, transparent, and respectful environment for minors. Designed exclusively for religious wake-up coordination, our systems implement rigid access controls and strict behavioral boundaries to prevent any form of exploitation, harassment, or harm to children.</p>
                     </div>
 
-                    <div class="section" id="en-nature">
-                        <h2>App Nature & Local Privacy</h2>
-                        <p>QuickChat is a helper utility tool designed to open the external WhatsApp application directly without saving phone numbers; it is not a social network or content-sharing platform:</p>
-                        <div class="callout-box">
-                            <ul>
-                                <li><strong>No Social Interaction:</strong> Users cannot interact, chat, or associate with each other inside the QuickChat application.</li>
-                                <li><strong>No User-Generated Content:</strong> The app has no features to post texts, upload images, or share videos/media files.</li>
-                                <li><strong>100% Local Storage:</strong> All app history logs and custom templates are stored locally on your device only and are never uploaded to remote servers.</li>
-                                <li><strong>No User Profiles:</strong> There is no capability to create accounts or public user profiles.</li>
-                            </ul>
-                        </div>
-                    </div>
-
-                    <div class="section" id="en-commitments">
-                        <h2>Safety Commitments</h2>
+                    <div class="section" id="en-age-limit">
+                        <h2>Age Thresholds</h2>
+                        <p>FajrLoop is intended for users capable of coordinating morning prayers:</p>
                         <ul>
-                            <li><strong>Not Targeting Minors:</strong> QuickChat is a neutral utility app and is not designed or intended to attract children or minors under the age of 13.</li>
-                            <li><strong>Free from Harmful Content:</strong> The app displays no advertisements, external suspicious links, or unethical media, making it completely safe for family use.</li>
-                            <li><strong>Preventing Abuse:</strong> Since the app lacks any messaging client or social features, there is zero opportunity to distribute or publish child exploitation materials or harmful communications.</li>
+                            <li>The minimum age threshold to utilize the application is <strong>13 years old</strong>.</li>
+                            <li>Users under 13 must operate the application under direct parental or legal guardian supervision.</li>
+                            <li>We do not collect personal identifiers from children, nor do we target minors with marketing or advertising campaigns.</li>
                         </ul>
                     </div>
 
-                    <div class="section" id="en-compliance">
-                        <h2>Legal Compliance</h2>
-                        <p>QuickChat complies with international laws and frameworks dedicated to child protection online, including:</p>
+                    <div class="section" id="en-safety-comm">
+                        <h2>Safe Communication within Circles</h2>
+                        <p>Since FajrLoop facilitates text chat and alert calls, we have integrated active guardrails to protect minors:</p>
                         <ul>
-                            <li>Children's Online Privacy Protection Act (COPPA).</li>
-                            <li>General Data Protection Regulation (GDPR).</li>
-                            <li>Child Sexual Abuse and Exploitation (CSAE) prevention laws.</li>
+                            <li><strong>Password-Protected Circles:</strong> Users can only join circles via private 4-digit invite codes shared manually. This prevents random encounters or entry of strangers.</li>
+                            <li><strong>Content Moderation:</strong> Sharing offensive text, media, or suspicious URLs in the loop chat is strictly prohibited.</li>
+                            <li><strong>Instant exit:</strong> Minors can leave any active loop immediately at any time with a single tap.</li>
                         </ul>
                     </div>
 
-                    <div class="section" id="en-responsibility">
-                        <h2>Responsibility Disclaimer</h2>
-                        <div class="callout-box">
-                            <p><strong>Important Note:</strong> QuickChat is merely a link-generator tool to help you redirect to the official WhatsApp messaging app. All actual conversations, text exchanges, and media transfers happen exclusively within the external official <strong>WhatsApp</strong> application.</p>
-                            <p>Chats are governed by the safety, security, and privacy policies enforced by <strong>WhatsApp LLC</strong>. To report harmful content or harassment inside a WhatsApp chat, please use WhatsApp's built-in reporting features or visit the official <a href="https://faq.whatsapp.com/" target="_blank">WhatsApp Help Center</a>.</p>
-                        </div>
+                    <div class="section" id="en-parental-ctrl">
+                        <h2>Parental Guidance Tips</h2>
+                        <p>We advise parents and guardians to adopt the following safety rules:</p>
+                        <ul>
+                            <li>Verify that your children only join loops with family members or friends they know personally in real life.</li>
+                            <li>Periodically review your child's loop member list to ensure no unknown accounts are present.</li>
+                            <li>Educate children on digital etiquette and reporting inappropriate behavior.</li>
+                        </ul>
                     </div>
 
-                    <div class="section" id="en-contact">
-                        <h2>Contact Us</h2>
-                        <p>For any inquiries or complaints regarding privacy, please contact us through the following channels:</p>
+                    <div class="section" id="en-reports">
+                        <h2>Reporting Abuse & Behavior Enforcement</h2>
+                        <p>We apply a strict Zero Tolerance policy regarding any behavior compromising minor safety:</p>
+                        <ul>
+                            <li>Any account broadcasting harassment, bullying, or inappropriate content will be permanently banned immediately.</li>
+                            <li>To report suspicious behavior or minor safety issues, contact our safety desk immediately:</li>
+                        </ul>
                         <div class="contact-grid">
                             <div class="contact-item">
-                                <div class="contact-item-label">Email / Technical Support</div>
+                                <div class="contact-item-label">Abuse Desk Email</div>
                                 <div class="contact-item-value"><a href="mailto:s.bagomri@gmail.com">s.bagomri@gmail.com</a></div>
-                            </div>
-                            <div class="contact-item">
-                                <div class="contact-item-label">WhatsApp Support</div>
-                                <div class="contact-item-value"><a href="https://wa.me/967770727055" dir="ltr">+967 770727055</a></div>
-                            </div>
-                            <div class="contact-item">
-                                <div class="contact-item-label">Website</div>
-                                <div class="contact-item-value"><a href="https://www.bagomri.com" target="_blank">www.bagomri.com</a></div>
-                            </div>
-                            <div class="contact-item">
-                                <div class="contact-item-label">Address</div>
-                                <div class="contact-item-value">Hadhramout, Republic of Yemen</div>
                             </div>
                         </div>
                     </div>
@@ -353,123 +315,69 @@
             </div>
         </div>
 
-        <div class="footer" id="arabicFooter">
-            <p>إصدار التطبيق: 1.0.0</p>
-            <p>آخر تحديث: يونيو 2026</p>
-            <p>كويك شات — تطبيق المراسلة المباشرة لواتساب</p>
-            <p><a href="index.html">سياسة الخصوصية</a> | <a href="terms.html">شروط الاستخدام</a> | <a href="delete-account.html">حذف البيانات</a></p>
-            <p style="margin-top: 20px;">&copy; 2026 Saleh Bagomri - جميع الحقوق محفوظة</p>
-        </div>
-
-        <div class="footer en" id="englishFooter">
-            <p>App Version: 1.0.0</p>
-            <p>Last Updated: June 2026</p>
-            <p>QuickChat — Direct WhatsApp Messenger</p>
-            <p><a href="index.html">Privacy Policy</a> | <a href="terms.html">Terms of Use</a> | <a href="delete-account.html">Data Deletion</a></p>
-            <p style="margin-top: 20px;">&copy; 2026 Saleh Bagomri - All Rights Reserved</p>
+        <div class="footer">
+            <p>حلقة الفجر 2026 © جميع الحقوق محفوظة - All Rights Reserved</p>
+            <p>صُنع بحب في اليمن 🇾🇪 - Made with love in Yemen</p>
+            <p style="margin-top: 12px; font-size: 11px;"><a href="index.html">سياسة الخصوصية - Privacy Policy</a> | <a href="terms.html">شروط الاستخدام - Terms of Use</a> | <a href="delete-account.html">طلب حذف البيانات - Data Deletion</a></p>
         </div>
     </div>
 
     <script>
         function showArabic() {
-            document.getElementById('arabicContent').style.display = 'block';
-            document.getElementById('englishContent').style.display = 'none';
-            document.getElementById('arabicSidebar').style.display = 'block';
-            document.getElementById('englishSidebar').style.display = 'none';
-            document.getElementById('arabicHeaderTitle').style.display = 'block';
-            document.getElementById('englishHeaderTitle').style.display = 'none';
-            document.getElementById('arabicFooter').style.display = 'block';
-            document.getElementById('englishFooter').style.display = 'none';
-
             document.getElementById('btnArabic').classList.add('active');
             document.getElementById('btnEnglish').classList.remove('active');
-            document.body.setAttribute('dir', 'rtl');
+            document.getElementById('arabicHeaderTitle').style.display = 'block';
+            document.getElementById('englishHeaderTitle').style.display = 'none';
+            document.getElementById('arabicSidebar').style.display = 'block';
+            document.getElementById('englishSidebar').style.display = 'none';
+            document.getElementById('arabicContent').style.display = 'block';
+            document.getElementById('englishContent').style.display = 'none';
+            document.documentElement.setAttribute('dir', 'rtl');
             document.documentElement.setAttribute('lang', 'ar');
-            updateActiveLinkOnLanguageChange();
         }
 
         function showEnglish() {
-            document.getElementById('arabicContent').style.display = 'none';
-            document.getElementById('englishContent').style.display = 'block';
-            document.getElementById('arabicSidebar').style.display = 'none';
-            document.getElementById('englishSidebar').style.display = 'block';
-            document.getElementById('arabicHeaderTitle').style.display = 'none';
-            document.getElementById('englishHeaderTitle').style.display = 'block';
-            document.getElementById('arabicFooter').style.display = 'none';
-            document.getElementById('englishFooter').style.display = 'block';
-
             document.getElementById('btnArabic').classList.remove('active');
             document.getElementById('btnEnglish').classList.add('active');
-            document.body.setAttribute('dir', 'ltr');
+            document.getElementById('arabicHeaderTitle').style.display = 'none';
+            document.getElementById('englishHeaderTitle').style.display = 'block';
+            document.getElementById('arabicSidebar').style.display = 'none';
+            document.getElementById('englishSidebar').style.display = 'block';
+            document.getElementById('arabicContent').style.display = 'none';
+            document.getElementById('englishContent').style.display = 'block';
+            document.documentElement.setAttribute('dir', 'ltr');
             document.documentElement.setAttribute('lang', 'en');
-            updateActiveLinkOnLanguageChange();
         }
 
-        const observerOptions = { root: null, rootMargin: '-10% 0px -70% 0px', threshold: 0 };
-        const observer = new IntersectionObserver((entries) => {
-            entries.forEach(entry => {
-                if (entry.isIntersecting) {
-                    const id = entry.target.getAttribute('id');
-                    if (id) {
-                        const isRtl = document.body.getAttribute('dir') === 'rtl';
-                        const prefix = isRtl ? 'ar-' : 'en-';
-                        if (!id.startsWith(prefix)) return;
-                        const activeSidebar = isRtl ? 'arabicSidebar' : 'englishSidebar';
-                        document.querySelectorAll(`#${activeSidebar} .sidebar-nav a`).forEach(a => a.classList.remove('active'));
-                        const currentLink = document.querySelector(`#${activeSidebar} .sidebar-nav a[href="#${id}"]`);
-                        if (currentLink) {
-                            currentLink.classList.add('active');
-                            if (window.innerWidth <= 768) {
-                                currentLink.scrollIntoView({ behavior: 'smooth', inline: 'center', block: 'nearest' });
-                            }
-                        }
-                    }
+        // Active state highlighter for sidebar navigation
+        const sections = document.querySelectorAll('.section');
+        const navLinksAr = document.querySelectorAll('#arabicSidebar .sidebar-nav a');
+        const navLinksEn = document.querySelectorAll('#englishSidebar .sidebar-nav a');
+
+        window.addEventListener('scroll', () => {
+            let current = '';
+            sections.forEach(section => {
+                const sectionTop = section.offsetTop;
+                const sectionHeight = section.clientHeight;
+                if (pageYOffset >= (sectionTop - 80)) {
+                    current = section.getAttribute('id');
                 }
             });
-        }, observerOptions);
-        document.querySelectorAll('.section').forEach(section => observer.observe(section));
 
-        function updateActiveLinkOnLanguageChange() {
-            const isRtl = document.body.getAttribute('dir') === 'rtl';
-            const prefix = isRtl ? 'ar-' : 'en-';
-            const activeSidebar = isRtl ? 'arabicSidebar' : 'englishSidebar';
-            const sections = Array.from(document.querySelectorAll('.section')).filter(s => s.id.startsWith(prefix));
-            let currentSection = sections[0];
-            let minDiff = Infinity;
-            sections.forEach(s => {
-                const rect = s.getBoundingClientRect();
-                const diff = Math.abs(rect.top);
-                if (diff < minDiff) { minDiff = diff; currentSection = s; }
-            });
-            if (currentSection) {
-                const id = currentSection.getAttribute('id');
-                document.querySelectorAll('.sidebar-nav a').forEach(a => a.classList.remove('active'));
-                const currentLink = document.querySelector(`#${activeSidebar} .sidebar-nav a[href="#${id}"]`);
-                if (currentLink) {
-                    currentLink.classList.add('active');
-                    if (window.innerWidth <= 768) {
-                        currentLink.scrollIntoView({ behavior: 'smooth', inline: 'center', block: 'nearest' });
-                    }
+            navLinksAr.forEach(link => {
+                link.classList.remove('active');
+                if (link.getAttribute('href') === '#' + current) {
+                    link.classList.add('active');
                 }
-            }
-        }
+            });
 
-        document.querySelectorAll('.sidebar-nav a').forEach(anchor => {
-            anchor.addEventListener('click', function(e) {
-                e.preventDefault();
-                const targetId = this.getAttribute('href');
-                const targetElement = document.querySelector(targetId);
-                if (targetElement) {
-                    targetElement.scrollIntoView({ behavior: 'smooth' });
-                    const isRtl = document.body.getAttribute('dir') === 'rtl';
-                    const activeSidebar = isRtl ? 'arabicSidebar' : 'englishSidebar';
-                    document.querySelectorAll(`#${activeSidebar} .sidebar-nav a`).forEach(a => a.classList.remove('active'));
-                    this.classList.add('active');
+            navLinksEn.forEach(link => {
+                link.classList.remove('active');
+                if (link.getAttribute('href') === '#' + current) {
+                    link.classList.add('active');
                 }
             });
         });
-
-        showArabic();
     </script>
 </body>
 </html>

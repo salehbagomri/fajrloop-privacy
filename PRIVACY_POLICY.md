@@ -1,70 +1,68 @@
 # سياسة الخصوصية - Privacy Policy
 
-**تطبيق كويك شات - QuickChat App**
+**تطبيق حلقة الفجر - FajrLoop App**
 
-**آخر تحديث: يونيو 2026 - Last Updated: June 2026**
+**آخر تحديث: يوليو 2026 - Last Updated: July 2026**
 
-**🔗 رابط السياسة على الويب: https://salehbagomri.github.io/quickchat-privacy/**
+**🔗 رابط السياسة على الويب: https://salehbagomri.github.io/fajrloop-privacy/**
 
 ---
 
 ## 🇾🇪 النسخة العربية
 
 ### 1. المقدمة
-مرحباً بك في تطبيق كويك شات (QuickChat). نحن ملتزمون التزاماً تاماً بحماية خصوصيتك وسرية تفاعلاتك. توضح هذه السياسة كيفية تعامل التطبيق مع بياناتك، وهو مصمم ليعمل بخصوصية كاملة دون أي حاجة لجمع أو تخزين بياناتك على أي خوادم سحابية خارجية.
+مرحباً بك في تطبيق حلقة الفجر (FajrLoop). نحن ملتزمون تماماً بحماية خصوصيتك وسرية بياناتك الشخصية. توضح هذه السياسة كيف يتعامل التطبيق مع بياناتك، ويهدف التطبيق لمساعدتك وأصدقائك على الاستيقاظ لصلاة الفجر بشكل جماعي آمن وموثوق.
 
 **تطوير وتصميم**: صالح باقمري
 **الموقع الإلكتروني**: www.bagomri.com
 **البريد الإلكتروني**: s.bagomri@gmail.com
 **حساب الإنستغرام**: [@salehbagomri](https://instagram.com/salehbagomri)
 
-### 2. البيانات التي نجمعها ونخزنها
-فلسفة تطبيق كويك شات هي **(الخصوصية أولاً)**. نحن لا نقوم بجمع أو طلب أي بيانات شخصية منك. جميع المعطيات تُحفظ محلياً على جهازك الشخصي فقط:
+### 2. البيانات التي نجمعها ونعالجها
+يعتمد تطبيق حلقة الفجر على توفير تجربة مزامنة آمنة بأقل قدر ممكن من البيانات الشخصية:
 
-#### 2.1 البيانات المحلية
-- **السجل الأخير (Recent History)**: أرقام الهواتف وتواريخ المحادثات التي قمت بفتحها عبر التطبيق، لتسهيل العودة إليها لاحقاً.
-- **قوالب الرسائل (Message Templates)**: الرسائل النصية الجاهزة التي تكتبها وتحفظها لتسهيل المراسلة السريعة.
-- **إعدادات التطبيق (App Settings)**: اختيارك للمظهر (فاتح/داكن) وتفضيلك الافتراضي لرمز الدولة.
+#### 2.1 البيانات السحابية (Firebase Cloud Storage & Database)
+يستخدم التطبيق خدمات **Firebase** الآمنة لحفظ ومزامنة الآتي:
+- **الملف الشخصي**: اسم المستخدم وصورته الشخصية (يتم جلبها عبر تسجيل الدخول بحساب Google).
+- **بيانات الحلقة (Halqa)**: معرف الحلقة، اسم الحلقة، وقائمة الأعضاء المشتركين معك في نفس الحلقة.
+- **سجل الاستيقاظ اليومي**: حالة الاستيقاظ الخاصة بك اليوم (هل استيقظت، ووقت الحل) لتظهر لأعضاء حلقتك.
+- **رسائل الدردشة**: الرسائل النصية المتبادلة داخل غرفة الدردشة المخصصة لحلقتك.
 
-#### 2.2 بيانات الاستخدام
-- **لا تحليلات ولا تتبع**: التطبيق لا يحتوي على أي برمجيات تتبع استخدام أو تحليلات سلوك المستخدمين.
-- **لا تقارير أخطاء شخصية**: لا نستخدم أي أدوات سحابية تجمع معلومات تعريفية عند حدوث خطأ بالتطبيق.
-
-**ملاحظة هامة**: لا يتطلب التطبيق تسجيل دخول أو إنشاء حساب أو كلمة مرور مطلقاً.
+#### 2.2 البيانات المحلية (Local Storage)
+- **مواقيت الصلاة**: يتم حساب مواقيت الصلاة محلياً على جهازك ولا نرفع إحداثيات موقعك الجغرافي لأي خادم.
+- **بيانات التفضيلات الكاش (Cached Preferences)**: اسم المستخدم وصورته وعدد مرات الاستيقاظ لحفظها وعرضها فوراً عند فتح التطبيق دون تأخير.
 
 ### 3. كيف نستخدم بياناتك
-تُستخدم البيانات المدخلة محلياً فقط لتوفير وظائف التطبيق الأساسية:
-- **توليد روابط المراسلة**: دمج رمز الدولة ورقم الهاتف لإنشاء الرابط المباشر الرسمي لواتساب (https://wa.me/...) وفتحه عبر تطبيق واتساب على جهازك.
-- **عرض السجل والقوالب**: لعرض وتسهيل وصولك وإدارتك للبيانات المحفوظة على هاتفك.
+تُستخدم البيانات فقط لتقديم الوظائف الأساسية للتطبيق:
+- **التنسيق بين الأعضاء**: لمشاركة كود الحلقة وتنبيه الأعضاء الآخرين بنجاحك في الاستيقاظ أو تعثرك.
+- **غرفة الدردشة**: لإرسال رسائل تشجيعية وتنسيقية بين أعضاء الحلقة.
+- **إحصائيات الاستيقاظ**: لمتابعة مدى التزامك ونشاطك في أداء الصلاة.
 
-### 4. مكان تخزين البيانات وحمايتها
-- **تخزين محلي آمن**: تُخزن بيانات السجل وقوالب الرسائل على الذاكرة الداخلية لهاتفك الشخصي باستخدام قاعدة بيانات **Hive** المحلية المشفرة/المحمية بنظام تشغيل الجوال.
-- **لا خوادم سحابية**: لا يتصل التطبيق بأي خادم خارجي، وبالتالي لا تخرج بياناتك من هاتفك عبر الإنترنت مطلقاً.
-
-### 5. مشاركة البيانات
+### 4. مشاركة البيانات
 ❌ **لا نبيع** بياناتك لأي طرف ثالث.
 ❌ **لا نشارك** معلوماتك مع أي شبكات أو شركات إعلانية.
-❌ **لا نستخدم** بياناتك لأي أغراض تجارية.
+❌ **لا نستخدم** بياناتك لأي أغراض تجارية أو دعائية.
 ❌ **لا توجد إعلانات** في التطبيق على الإطلاق.
 
-### 6. حقوقك والتحكم بالبيانات
-بما أن بياناتك مخزنة محلياً بالكامل، فإنك تملك كامل الصلاحيات لإدارتها ومسحها فورياً:
-- **المسح من التطبيق**: يمكنك حذف أي رقم من السجل، أو مسح السجل كاملاً، أو تعديل وحذف القوالب.
-- **المسح من إعدادات الهاتف**: يمكنك مسح جميع بيانات التطبيق نهائياً بالذهاب إلى إعدادات الهاتف ← التطبيقات ← QuickChat ← التخزين ← مسح البيانات.
-- **إلغاء التثبيت**: عند إلغاء تثبيت التطبيق من الهاتف، يتم مسح كافة البيانات المرتبطة به محلياً وتلقائياً.
+### 5. الأذونات المطلوبة وعملها
+يحتاج التطبيق الصلاحيات التالية للعمل بشكل موثوق ومقاومة القتل في الخلفية:
+- 🔔 **الإشعارات (Notifications)**: لإرسال تنبيهات الاستيقاظ وإشعارات المحادثات من زملائك.
+- ⏰ **المنبه الدقيق (Exact Alarms)**: لضمان رنين منبه الفجر بالثانية وبدقة متناهية.
+- 🔋 **تجاهل تحسين البطارية (Ignore Battery Optimization)**: لمنع نظام أندرويد من قتل تطبيق المنبه في الخلفية أثناء النوم.
+- 🖼️ **الظهور فوق التطبيقات الأخرى (System Overlay)**: لإبراز شاشة التحدي ومنع تجاوز المنبه أثناء استخدام الهاتف.
+- 🚀 **Full Screen Intent**: لفتح شاشة المنبه تلقائياً على كامل الشاشة حتى عند قفل الجوال.
 
-### 7. الأذونات المطلوبة
-- 🌐 **الاتصال بالإنترنت**: يطلب التطبيق إذن الإنترنت العام لتوجيهك وفتح روابط واتساب الرسمية.
-
-### 8. إخلاء المسؤولية والتبعية لـ WhatsApp
-تطبيق كويك شات هو أداة مستقلة تماماً ومطورة من قبل مطور مستقل. لا توجد أي علاقة تبعية أو رعاية أو شراكة رسمية تجمع بين كويك شات وشركة **WhatsApp LLC** أو شركة **Meta Platforms, Inc.** أو أي من العلامات التجارية التابعة لها.
+### 6. حقوقك وحذف البيانات
+يمكنك حذف حسابك وكافة البيانات المرتبطة بك في أي وقت:
+- **المسح من التطبيق**: يمكنك الضغط على خيار "حذف الحساب" من الإعدادات لمسح ملفك الشخصي وسجل الاستيقاظ نهائياً من خوادم Firebase.
+- **طلب الحذف الفوري**: يمكنك مراسلتنا مباشرة عبر البريد الإلكتروني (s.bagomri@gmail.com) وسنقوم بحذف بياناتك في غضون 24 ساعة.
 
 ---
 
 ## 🇬🇧 English Version
 
 ### 1. Introduction
-Welcome to QuickChat. We are fully committed to protecting your privacy and security. This Privacy Policy explains how the app handles your data. QuickChat is designed to work with absolute privacy without collecting or storing any of your information on external cloud servers.
+Welcome to FajrLoop. We are fully committed to protecting your privacy and personal data. This Privacy Policy explains how the app collects, processes, and secures your information to enable peer-to-peer accountability for waking up to Fajr prayer.
 
 **Developer**: Saleh Bagomri
 **Website**: www.bagomri.com
@@ -72,51 +70,47 @@ Welcome to QuickChat. We are fully committed to protecting your privacy and secu
 **Instagram**: [@salehbagomri](https://instagram.com/salehbagomri)
 
 ### 2. Data We Process & Store
-Our core philosophy is **(Privacy-First)**. We do not collect or request any personal data. All app data is stored exclusively on your local device:
+FajrLoop gathers only the minimal required information necessary to manage wake-up circles:
 
-#### 2.1 Local Data
-- **Recent History**: Phone numbers and timestamps of chats you opened through the app, stored locally for quick access.
-- **Message Templates**: Text templates you write and save for quick reuse.
-- **App Settings**: Your selected theme preference (light/dark) and your default country code selection.
+#### 2.1 Cloud Data (Firebase Realtime Database & Auth)
+We securely synchronize and store:
+- **User Profile:** Your display name and profile picture URL (retrieved via Google Sign-In authentication).
+- **Halqa (Circle) Data:** Circle name, invite code, and the member association list.
+- **Daily Wake-up Status:** Your daily completion status (awake time, passed challenge status) to display to loop members.
+- **Chat Messages:** Text messages sent within your active wake-up circle chat.
 
-#### 2.2 Usage Data
-- **No Analytics / No Tracking**: The app does not include any analytics libraries or user behavior trackers.
-- **No Personal Crash Logs**: We do not collect personally identifiable crash details.
-
-**Important Note**: QuickChat does not require any registration, account creation, or login.
+#### 2.2 Local Cached Data
+- **Prayer Timings:** Calculated locally using the offline Adhan library. Your GPS coordinates never leave your device.
+- **Profile Cache:** Cached profile and status numbers stored locally using SharedPreferences to prevent startup lag or UI flickering.
 
 ### 3. How We Use Your Data
-Your locally input data is used only to power the core features of the application:
-- **Generating Chat Links**: Constructing the official WhatsApp direct API link (https://wa.me/...) and launching it on your device.
-- **Displaying Templates & History**: Allowing you to access, edit, and wipe your cached data inside the interface.
+Data is processed strictly to maintain app functionality:
+- **Circle Coordination:** Coordinating who is next to wake up, who is awake, and sending alarms/alerts.
+- **Internal Chat:** Exchanging textual messages between members of the same loop.
+- **Statistics:** Calculating and displaying your streak and commitment percentage.
 
-### 4. Data Storage and Security
-- **Secure Local Storage**: Recent history and templates are stored locally using <strong>Hive</strong>, a fast, lightweight NoSQL database, secured by your device's operating system.
-- **No Cloud Database**: The app does not connect to any external cloud database, ensuring your data never leaves your device over the internet.
-
-### 5. Data Sharing
+### 4. Data Sharing
 ❌ **We do not sell** your data to any third party.
-❌ **We do not share** your personal info with advertising companies.
-❌ **We do not use** your data for commercial purposes.
+❌ **We do not share** your personal info with advertising networks.
+❌ **We do not use** your data for marketing or commercial purposes.
 ❌ **No advertisements** are included in the app.
 
-### 6. User Rights & Data Control
-Since your data resides entirely on your device, you hold absolute control:
-- **Delete from App**: You can clear individual entries, the entire history log, or your templates directly in the app.
-- **Wipe from System Settings**: You can clear all app data under Settings -> Apps -> QuickChat -> Storage -> Clear Data.
-- **Uninstall**: Uninstalling the app automatically and permanently wipes all local cached database files from your device.
+### 5. Required Permissions & Functionality
+FajrLoop mandates the following permissions to ensure background reliability:
+- 🔔 **Notifications:** Displaying wake-up notifications and chat messages.
+- ⏰ **Exact Alarms:** Scheduling exact-second wake-up alarms.
+- 🔋 **Ignore Battery Optimization:** Protecting the alarm service from being killed by Android's battery-saving restrictions.
+- 🖼️ **Draw Over Other Apps (Overlay):** Displaying the wake-up challenge activity over other active screens to prevent bypass.
+- 🚀 **Full Screen Intent:** Launching the ringing activity automatically when the screen is locked.
 
-### 7. Required Permissions
-- 🌐 **Internet**: Required by the mobile OS to launch and redirect to official WhatsApp Web/API links.
-
-### 8. Disclaimer & WhatsApp Affiliation
-QuickChat is an independent utility tool. It is not affiliated, associated, authorized, endorsed by, or in any way officially connected with **WhatsApp LLC**, **Meta Platforms, Inc.**, or any of their registered trademarks.
+### 6. User Rights & Data Deletion
+You retain absolute control over your personal data:
+- **Account Deletion:** You can delete your account and wipe all database references permanently from Settings -> Delete Account.
+- **Manual Deletion Request:** You can email us at s.bagomri@gmail.com and we will purge your database records within 24 hours.
 
 ---
 
-**Version**: 1.0.0
-**Effective Date**: June 2026
-**App Version**: 1.0.0
-
-كويك شات 2026 © - جميع الحقوق محفوظة - All Rights Reserved
-صُنع بحب في اليمن - Made with love in Yemen
+**Version**: 1.0.0  
+**Effective Date**: July 2026  
+FajrLoop © 2026 - All Rights Reserved  
+Made with love in Yemen 🇾🇪

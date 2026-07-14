@@ -3,22 +3,22 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="سياسة الخصوصية لتطبيق كويك شات - Privacy Policy for QuickChat App">
+    <meta name="description" content="سياسة الخصوصية لتطبيق حلقة الفجر - Privacy Policy for FajrLoop App">
     <meta name="author" content="Saleh Bagomri">
-    <title>سياسة الخصوصية - كويك شات | Privacy Policy - QuickChat</title>
+    <title>سياسة الخصوصية - حلقة الفجر | Privacy Policy - FajrLoop</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@300;400;500;600;700&display=swap" rel="stylesheet">
     <style>
         :root {
-            --primary-color: #075E54;
-            --secondary-color: #54656f;
-            --accent-color: #128C7E;
-            --accent-hover: #075E54;
-            --border-color: #e2e8f0;
-            --bg-color: #f4f7f6;
-            --surface-color: #ffffff;
-            --text-color: #111b21;
+            --primary-color: #FFD700; /* Gold */
+            --secondary-color: #B0B0C5;
+            --accent-color: #A855F7;
+            --accent-hover: #8B5CF6;
+            --border-color: #1E293B;
+            --bg-color: #07071B;
+            --surface-color: #131B2A;
+            --text-color: #FFFFFF;
             --sidebar-width: 240px;
         }
         * { margin: 0; padding: 0; box-sizing: border-box; }
@@ -43,7 +43,7 @@
         .header-title p { font-size: 14px; color: var(--secondary-color); }
         .language-toggle {
             display: inline-flex;
-            background: #e9ebea;
+            background: #1e293b;
             border: 1px solid var(--border-color);
             border-radius: 6px;
             padding: 3px;
@@ -64,7 +64,7 @@
         .language-toggle button.active {
             background: var(--surface-color);
             color: var(--primary-color);
-            box-shadow: 0 1px 3px rgba(0,0,0,0.08);
+            box-shadow: 0 1px 3px rgba(0,0,0,0.3);
         }
         .main-layout { display: flex; gap: 48px; }
         .sidebar { width: var(--sidebar-width); position: sticky; top: 40px; height: fit-content; flex-shrink: 0; }
@@ -90,8 +90,8 @@
             text-align: left;
         }
         .sidebar-nav a:hover { color: var(--primary-color); }
-        .sidebar-nav a.active { color: var(--accent-color); border-right-color: var(--accent-color); font-weight: 600; }
-        [dir="ltr"] .sidebar-nav a.active { border-left-color: var(--accent-color); }
+        .sidebar-nav a.active { color: var(--primary-color); border-right-color: var(--primary-color); font-weight: 600; }
+        [dir="ltr"] .sidebar-nav a.active { border-left-color: var(--primary-color); }
         .content-area { flex-grow: 1; max-width: 780px; }
         .section { margin-bottom: 56px; scroll-margin-top: 40px; }
         .section h2 {
@@ -103,33 +103,33 @@
             padding-bottom: 8px;
         }
         .section h3 { font-size: 15px; font-weight: 600; color: var(--primary-color); margin: 24px 0 10px; }
-        .section p { margin-bottom: 16px; font-size: 14px; color: var(--text-color); text-align: justify; }
+        .section p { margin-bottom: 16px; font-size: 14px; color: var(--secondary-color); text-align: justify; }
         .section ul { list-style: none; margin-bottom: 20px; }
         .section ul li {
             font-size: 14px;
             margin-bottom: 10px;
-            color: var(--text-color);
+            color: var(--secondary-color);
             position: relative;
             padding-right: 18px;
         }
         [dir="ltr"] .section ul li { padding-right: 0; padding-left: 18px; }
-        .section ul li::before { content: "•"; color: var(--accent-color); position: absolute; right: 0; top: 0; font-weight: bold; }
+        .section ul li::before { content: "•"; color: var(--primary-color); position: absolute; right: 0; top: 0; font-weight: bold; }
         [dir="ltr"] .section ul li::before { right: auto; left: 0; }
-        .section ul li strong { color: var(--primary-color); }
-        .callout-box { background: #fafafa; border: 1px solid var(--border-color); border-radius: 8px; padding: 24px; margin: 24px 0; }
+        .section ul li strong { color: var(--text-color); }
+        .callout-box { background: var(--surface-color); border: 1px solid var(--border-color); border-radius: 8px; padding: 24px; margin: 24px 0; }
         .callout-box h3 { margin-top: 0; font-size: 14px; font-weight: 600; color: var(--primary-color); margin-bottom: 12px; }
         .callout-box ul { margin-bottom: 0; }
-        .callout-box p { font-size: 14px; color: var(--text-color); margin-bottom: 12px; }
+        .callout-box p { font-size: 14px; color: var(--secondary-color); margin-bottom: 12px; }
         .callout-box p:last-child { margin-bottom: 0; }
         .contact-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px; margin-top: 20px; }
-        .contact-item { background: #fafafa; border: 1px solid var(--border-color); border-radius: 8px; padding: 16px; }
+        .contact-item { background: var(--surface-color); border: 1px solid var(--border-color); border-radius: 8px; padding: 16px; }
         .contact-item-label { font-size: 11px; font-weight: 600; text-transform: uppercase; color: var(--secondary-color); margin-bottom: 6px; letter-spacing: 0.5px; }
         .contact-item-value { font-size: 14px; color: var(--primary-color); font-weight: 500; word-break: break-all; }
-        .contact-item-value a { color: var(--accent-color); text-decoration: none; }
+        .contact-item-value a { color: var(--primary-color); text-decoration: none; }
         .contact-item-value a:hover { text-decoration: underline; }
         .footer { border-top: 1px solid var(--border-color); padding: 40px 0; margin-top: 80px; text-align: center; font-size: 13px; color: var(--secondary-color); }
         .footer p { margin-bottom: 6px; }
-        .footer a { color: var(--accent-color); text-decoration: none; }
+        .footer a { color: var(--primary-color); text-decoration: none; }
         .footer a:hover { text-decoration: underline; }
         .en { display: none; }
         @media (max-width: 768px) {
@@ -161,7 +161,7 @@
             .sidebar-nav::-webkit-scrollbar { display: none; }
             .sidebar-nav a { border-right: none; border-bottom: 2px solid transparent; margin-right: 0; padding: 6px 14px; white-space: nowrap; text-align: center; font-size: 13px; }
             [dir="ltr"] .sidebar-nav a { border-left: none; margin-left: 0; text-align: center; }
-            .sidebar-nav a.active { border-right-color: transparent; border-bottom-color: var(--accent-color); }
+            .sidebar-nav a.active { border-right-color: transparent; border-bottom-color: var(--primary-color); }
             .section { scroll-margin-top: 72px; }
         }
     </style>
@@ -170,14 +170,14 @@
     <div class="layout-wrapper">
         <div class="header">
             <div class="header-title" id="arabicHeaderTitle">
-                <h1>كويك شات</h1>
-                <p>تطبيق المراسلة المباشرة لواتساب — سياسة الخصوصية</p>
-                <p style="font-size: 12px; margin-top: 6px; color: var(--secondary-color);">آخر تحديث: يونيو 2026</p>
+                <h1>حلقة الفجر</h1>
+                <p>تنسيق الاستيقاظ المشترك لصلاة الفجر — سياسة الخصوصية</p>
+                <p style="font-size: 12px; margin-top: 6px; color: var(--secondary-color);">آخر تحديث: يوليو 2026</p>
             </div>
             <div class="header-title en" id="englishHeaderTitle">
-                <h1>QuickChat</h1>
-                <p>Direct WhatsApp Messenger — Privacy Policy</p>
-                <p style="font-size: 12px; margin-top: 6px; color: var(--secondary-color);">Last Updated: June 2026</p>
+                <h1>FajrLoop</h1>
+                <p>Mutual Waking Accountability for Fajr — Privacy Policy</p>
+                <p style="font-size: 12px; margin-top: 6px; color: var(--secondary-color);">Last Updated: July 2026</p>
             </div>
             <div class="language-toggle">
                 <button id="btnArabic" class="active" onclick="showArabic()">العربية</button>
@@ -190,14 +190,12 @@
                 <nav class="sidebar-nav">
                     <a href="#ar-intro" class="active">المقدمة</a>
                     <a href="#ar-principles">مبادئنا الأساسية</a>
-                    <a href="#ar-data">البيانات التي نجمعها</a>
+                    <a href="#ar-data">البيانات التي نعالجها</a>
                     <a href="#ar-usage">كيفية استخدام البيانات</a>
-                    <a href="#ar-storage">مكان تخزين البيانات</a>
+                    <a href="#ar-storage">أمن وحفظ البيانات</a>
                     <a href="#ar-sharing">مشاركة البيانات</a>
-                    <a href="#ar-rights">حقوق المستخدمين</a>
+                    <a href="#ar-rights">حذف الحساب والتحكم</a>
                     <a href="#ar-permissions">الأذونات المطلوبة</a>
-                    <a href="#ar-disclaimer">إخلاء المسؤولية والتبعية</a>
-                    <a href="#ar-consent">الموافقة والإقرار</a>
                     <a href="#ar-contact">الاتصال بنا</a>
                 </nav>
             </aside>
@@ -206,14 +204,12 @@
                 <nav class="sidebar-nav">
                     <a href="#en-intro">Introduction</a>
                     <a href="#en-principles">Core Principles</a>
-                    <a href="#en-data">Data We Collect</a>
+                    <a href="#en-data">Data We Process</a>
                     <a href="#en-usage">Data Usage</a>
-                    <a href="#en-storage">Data Storage</a>
+                    <a href="#en-storage">Data Security</a>
                     <a href="#en-sharing">Data Sharing</a>
-                    <a href="#en-rights">User Rights</a>
+                    <a href="#en-rights">Account Deletion</a>
                     <a href="#en-permissions">Required Permissions</a>
-                    <a href="#en-disclaimer">Disclaimer & Affiliation</a>
-                    <a href="#en-consent">Consent</a>
                     <a href="#en-contact">Contact Us</a>
                 </nav>
             </aside>
@@ -223,115 +219,100 @@
                 <div class="content ar" id="arabicContent">
                     <div class="section" id="ar-intro">
                         <h2>المقدمة</h2>
-                        <p>مرحباً بك في تطبيق كويك شات (QuickChat). هو أداة ذكية وخفيفة مصممة لتسهيل فتح محادثات واتساب مباشرة مع أرقام الهواتف دون الحاجة لحفظها في جهات اتصالك. خصوصيتك تهمنا للغاية؛ توضح هذه السياسة كيف يعمل التطبيق بخصوصية تامة ودون جمع أي بيانات خاصة بك على أي خوادم خارجية.</p>
+                        <p>مرحباً بك في تطبيق حلقة الفجر (FajrLoop). نحن ندرك أهمية الخصوصية ونلتزم التزاماً كاملاً بحماية بياناتك الشخصية. يهدف التطبيق لمساعدة المسلمين على الاستيقاظ لصلاة الفجر جماعياً عبر نظام حلقات مغلق مبني على المسؤولية المتبادلة. توضح هذه السياسة كيف نقوم بجمع واستخدام ومزامنة بياناتك بأمان تام.</p>
                     </div>
 
                     <div class="section" id="ar-principles">
                         <h2>مبادئنا الأساسية في الخصوصية</h2>
                         <div class="callout-box">
                             <ul>
-                                <li><strong>لا خوادم سحابية:</strong> التطبيق لا يملك ولا يتصل بأي خوادم خارجية لحفظ بياناتك.</li>
-                                <li><strong>تخزين محلي بالكامل:</strong> جميع بيانات التطبيق (مثل السجل والقوالب) تُحفظ بأمان داخل جهازك فقط.</li>
-                                <li><strong>لا إعلانات:</strong> التطبيق مجاني بالكامل وخالٍ من الإعلانات التي قد تتتبع استخدامك.</li>
-                                <li><strong>لا حسابات تسجيل:</strong> لا تحتاج لإنشاء حساب، بريد إلكتروني، أو كلمة مرور لاستخدام التطبيق.</li>
+                                <li><strong>الحد الأدنى من البيانات:</strong> نجمع فقط البيانات الضرورية لمزامنة حالة الاستيقاظ بين أصدقائك في الحلقة.</li>
+                                <li><strong>تزامن سحابي آمن:</strong> تتم مزامنة الرسائل وحالة الاستيقاظ عبر خوادم Firebase الآمنة والمشفرة.</li>
+                                <li><strong>حسابات محمية:</strong> نستخدم نظام تسجيل الدخول عبر Google لمنع الحسابات الوهمية ولتأمين اتصالاتك.</li>
+                                <li><strong>انعدام الإعلانات والتعقب:</strong> التطبيق مجاني بالكامل وخالٍ من الإعلانات تماماً ولا يحتوي على ملفات تعريفية دعائية.</li>
                             </ul>
                         </div>
                     </div>
 
                     <div class="section" id="ar-data">
-                        <h2>البيانات التي نجمعها</h2>
-                        <p>تطبيق كويك شات لا يقوم بجمع أي معلومات تعريف شخصية. البيانات الوحيدة التي يتم التعامل معها هي البيانات التي تُنشئها أنت وتُخزن محلياً على هاتفك:</p>
+                        <h2>البيانات التي نعالجها ونخزنها</h2>
+                        <p>لتشغيل التطبيق والتحقق من التزام الأعضاء، يقوم حلقة الفجر بمعالجة البيانات التالية:</p>
                         <ul>
-                            <li><strong>السجل الأخير (Recent Chats):</strong> أرقام الهواتف والتوقيت للمحادثات التي قمت بفتحها مؤخراً، لتسهيل الرجوع إليها.</li>
-                            <li><strong>قوالب الرسائل (Message Templates):</strong> الرسائل الجاهزة التي تقوم بكتابتها وحفظها لإعادة استخدامها.</li>
-                            <li><strong>إعدادات التطبيق (App Preferences):</strong> خياراتك الخاصة بالمظهر (فاتح/داكن) ورمز الدولة الافتراضي.</li>
+                            <li><strong>بيانات الهوية الشخصية:</strong> اسم العرض وصورتك الشخصية (يتم جلبهما عبر مصادقة Google بعد موافقتك).</li>
+                            <li><strong>بيانات الحلقة المشتركة:</strong> اسم الحلقة المعرف، كود الدعوة، وتواريخ سجلات الاستيقاظ اليومية.</li>
+                            <li><strong>رسائل الدردشة:</strong> الرسائل النصية والتحفيزية التي ترسلها داخل غرفة الدردشة الخاصة بحلقتك لتنسيق الاستيقاظ.</li>
+                            <li><strong>حالة المنبه اليومية:</strong> هل قمت بحل التحدي بنجاح، ووقت استيقاظك الفعلي لمشاركته مع العضو المسؤول عن إيقاظك.</li>
                         </ul>
                         <div class="callout-box">
-                            <p><strong>ملاحظة:</strong> نحن لا نجمع أي تقارير أخطاء شخصية ولا نستخدم أي برمجيات تتبع أو تحليلات (No Analytics / No Tracking).</p>
+                            <p><strong>ملاحظة حول الموقع الجغرافي:</strong> نقوم بحساب أوقات الصلاة محلياً على جهازك، ويتم حفظ إحداثيات موقعك في الذاكرة المحلية فقط ولا يتم إرسالها أو حفظها في أي خادم خارجي.</p>
                         </div>
                     </div>
 
                     <div class="section" id="ar-usage">
                         <h2>كيفية استخدام البيانات</h2>
-                        <p>تُستخدم البيانات التي يتم إدخالها محلياً فقط لتوفير وظائف التطبيق الأساسية:</p>
+                        <p>تُستخدم البيانات المدخلة والمزامنة لتشغيل خصائص التطبيق الأساسية:</p>
                         <ul>
-                            <li><strong>توليد روابط المراسلة:</strong> نستخدم رقم الهاتف ورمز الدولة لإنشاء رابط واتساب الرسمي المباشر (https://wa.me/...) وفتحه عبر تطبيق واتساب المثبت على جهازك.</li>
-                            <li><strong>إدارة القوالب والسجل:</strong> لعرض وتسهيل وصولك لقوالبك وسجلك مباشرة من واجهة التطبيق.</li>
+                            <li><strong>تنسيق حلقة الاستيقاظ:</strong> لمشاركة وتحديد العضو التالي المطلوب إيقاظه هاتفياً أو عبر التنبيهات.</li>
+                            <li><strong>توليد سجل الالتزام:</strong> لحساب نسبة استيقاظك وعرض إحصائياتك الشخصية لتشجيع أعضاء الحلقة.</li>
+                            <li><strong>التواصل الداخلي:</strong> لعرض دردشة الحلقة المباشرة ومشاركة رسائل الدعم والاتصال.</li>
                         </ul>
                     </div>
 
                     <div class="section" id="ar-storage">
-                        <h2>مكان تخزين وأمان البيانات</h2>
+                        <h2>أمن وحفظ البيانات</h2>
                         <div class="callout-box">
-                            <h3>التخزين المحلي الآمن</h3>
+                            <h3>حماية التخزين المحلي والسحابي</h3>
                             <ul>
-                                <li>تُخزن أرقام السجل وقوالب الرسائل محلياً على جهازك باستخدام قاعدة بيانات <strong>Hive</strong> الخفيفة والمؤمنة من قبل نظام تشغيل الهاتف.</li>
-                                <li>تُخزن إعدادات التطبيق والمظهر محلياً باستخدام <strong>SharedPreferences</strong>.</li>
-                                <li>لا تنتقل هذه البيانات أبداً عبر الإنترنت ولا يتم رفعها لأي خادم.</li>
-                            </ul>
+                                <li>تتم مزامنة المحادثات وحالة الحلقة وسجلات الاستيقاظ مباشرة وبشكل آمن عبر خوادم **Google Firebase** المشفرة بنظام SSL/TLS.</li>
+                                <li>تُخزن التفضيلات المحلية والبيانات المؤقتة والاسم والصورة محلياً على هاتفك باستخدام نظام **SharedPreferences** الآمن والتابع للجهاز.</li>
+                                </ul>
                         </div>
                     </div>
 
                     <div class="section" id="ar-sharing">
                         <h2>مشاركة البيانات</h2>
-                        <div class="callout-box" style="border-left: 4px solid #ef4444;">
-                            <h3>سياسة عدم مشاركة البيانات مطلقاً</h3>
-                            <p>بما أننا لا نجمع أو نخزن بياناتك في أي خادم سحابي، فمن المستحيل بالنسبة لنا بيع أو تأجير أو مشاركة معلوماتك مع أي طرف ثالث، أو شركات إعلانية، أو جهات تسويق.</p>
+                        <div class="callout-box" style="border-left: 4px solid #FFD700;">
+                            <h3>سياسة عدم مشاركة البيانات مع أطراف ثالثة</h3>
+                            <p>نحن لا نبيع، ولا نؤجر، ولا نشارك بياناتك الشخصية أو تفاعلاتك داخل التطبيق مع أي شركات إعلانية أو جهات تسويقية. تقتصر مشاركة بياناتك (الاسم، الصورة، حالة الاستيقاظ، الرسائل) على أعضاء الحلقة المغلقة التي قمت بالانضمام إليها بكامل إرادتك فقط.</p>
                         </div>
                     </div>
 
                     <div class="section" id="ar-rights">
-                        <h2>حقوق المستخدمين والتحكم بالبيانات</h2>
-                        <p>تتمتع بالتحكم الكامل ببياناتك لأنها موجودة على جهازك الشخصي:</p>
+                        <h2>حذف الحساب والتحكم بالبيانات</h2>
+                        <p>تملك كامل الحقوق والسيطرة على بياناتك المسجلة:</p>
                         <ul>
-                            <li><strong>حذف السجل:</strong> يمكنك مسح أي رقم أو السجل بأكمله من داخل واجهة التطبيق.</li>
-                            <li><strong>إدارة القوالب:</strong> يمكنك إضافة وتعديل وحذف أي قالب رسالة في أي وقت.</li>
-                            <li><strong>مسح البيانات النهائي:</strong> يمكنك الذهاب لإعدادات هاتفك ← التطبيقات ← كويك شات ← التخزين ← "مسح البيانات"، وسيؤدي هذا لمسح جميع السجلات والقوالب فوراً من الهاتف.</li>
-                            <li><strong>إلغاء التثبيت:</strong> عند قيامك بإلغاء تثبيت التطبيق، يقوم نظام الهاتف تلقائياً بمسح كافة البيانات المحلية المرتبطة به.</li>
+                            <li><strong>مغادرة الحلقة:</strong> يمكنك الخروج من الحلقة في أي وقت، وسيتم فوراً حذف ارتباطك بها وإعادة ترتيب الحلقة تلقائياً بين بقية الأعضاء.</li>
+                            <li><strong>حذف الحساب النهائي:</strong> يتوفر زر "حذف الحساب" في إعدادات التطبيق يقوم بمسح ملفك الشخصي بالكامل وجميع سجلاتك من خوادم Firebase فوراً.</li>
+                            <li><strong>طلب المسح اليدوي:</strong> يمكنك إرسال بريد إلكتروني للدعم الفني لمسح كل بياناتك في غضون 24 ساعة.</li>
                         </ul>
                     </div>
 
                     <div class="section" id="ar-permissions">
-                        <h2>الأذونات المطلوبة</h2>
-                        <p>يطلب التطبيق حداً أدنى من الأذونات ليعمل:</p>
+                        <h2>الأذونات والصلاحيات المطلوبة</h2>
+                        <p>يتطلب التطبيق الأذونات التالية ليعمل بكفاءة:</p>
                         <ul>
-                            <li><strong>الاتصال بالإنترنت:</strong> هذا الإذن مطلوب فقط من نظام التشغيل ليتمكن التطبيق من توجيهك وفتح روابط واتساب الرسمية.</li>
+                            <li><strong>المنبه الدقيق (Exact Alarm):</strong> لضمان إطلاق المنبه في موقت الفجر الفعلي دون تأخير من النظام.</li>
+                            <li><strong>الإشعارات (Notifications):</strong> لاستقبال تنبيهات المحادثات ورسائل التحفيز.</li>
+                            <li><strong>تجاهل تحسين البطارية:</strong> لحماية التطبيق من الإيقاف بواسطة ميزات توفير الطاقة الصارمة للهاتف.</li>
+                            <li><strong>الظهور فوق التطبيقات (Overlay):</strong> لعرض شاشة تحدي الاستيقاظ الكروية مباشرة ومنع تجاوزها أثناء رنين المنبه.</li>
                         </ul>
-                    </div>
-
-                    <div class="section" id="ar-disclaimer">
-                        <h2>إخلاء المسؤولية والتبعية</h2>
-                        <div class="callout-box">
-                            <p>تطبيق كويك شات (QuickChat) هو تطبيق مستقل تماماً. لا يرتبط، ولا يتبع، ولا تموله، ولا تدعمه، ولا يمت بصلة رسمية بأي شكل من الأشكال بشركة <strong>WhatsApp LLC</strong> أو شركة <strong>Meta Platforms, Inc.</strong> أو أي من الشركات التابعة لها.</p>
-                            <p>العلامة التجارية "WhatsApp" هي ملك لأصحابها، ويُستخدم الاسم في هذا التطبيق فقط لأغراض إرشادية وتوضيحية للخدمة.</p>
-                        </div>
-                    </div>
-
-                    <div class="section" id="ar-consent">
-                        <h2>الموافقة والإقرار</h2>
-                        <p>باستخدامك لتطبيق كويك شات، فإنك توافق على سياسة الخصوصية هذه وعلى تخزين السجل والقوالب محلياً على جهازك الشخصي.</p>
-                        <p>للاطلاع على شروط الاستخدام، يرجى مراجعة <a href="terms.html">شروط الاستخدام</a>.</p>
                     </div>
 
                     <div class="section" id="ar-contact">
                         <h2>الاتصال بنا</h2>
-                        <p>لأي استفسار أو شكوى بخصوص الخصوصية، يُرجى التواصل معنا عبر القنوات التالية:</p>
+                        <p>لأي استفسارات قانونية أو تقنية بخصوص الخصوصية والبيانات:</p>
                         <div class="contact-grid">
                             <div class="contact-item">
                                 <div class="contact-item-label">البريد الإلكتروني / الدعم الفني</div>
                                 <div class="contact-item-value"><a href="mailto:s.bagomri@gmail.com">s.bagomri@gmail.com</a></div>
                             </div>
                             <div class="contact-item">
-                                <div class="contact-item-label">الدعم عبر الواتساب</div>
-                                <div class="contact-item-value"><a href="https://wa.me/967770727055" dir="ltr">+967 770727055</a></div>
-                            </div>
-                            <div class="contact-item">
                                 <div class="contact-item-label">الموقع الإلكتروني</div>
                                 <div class="contact-item-value"><a href="https://www.bagomri.com" target="_blank">www.bagomri.com</a></div>
                             </div>
                             <div class="contact-item">
-                                <div class="contact-item-label">العنوان</div>
-                                <div class="contact-item-value">حضرموت، الجمهورية اليمنية</div>
+                                <div class="contact-item-label">المستودع الرئيسي</div>
+                                <div class="contact-item-value"><a href="https://github.com/salehbagomri/fajrloop" target="_blank">fajrloop</a></div>
                             </div>
                         </div>
                     </div>
@@ -341,115 +322,100 @@
                 <div class="content en" id="englishContent">
                     <div class="section" id="en-intro">
                         <h2>Introduction</h2>
-                        <p>Welcome to QuickChat. QuickChat is a smart, lightweight utility tool designed to help you open WhatsApp chats directly with phone numbers without saving them to your contacts. Your privacy is our highest priority; this policy explains how the app works with complete privacy without collecting any of your data on external servers.</p>
+                        <p>Welcome to FajrLoop. We prioritize your privacy and are fully committed to protecting your personal data. FajrLoop is built to coordinate congregational waking up for Fajr prayer using a peer-to-peer accountability circle (Halqa). This policy details how we collect, process, and secure your information.</p>
                     </div>
 
                     <div class="section" id="en-principles">
                         <h2>Our Core Privacy Principles</h2>
                         <div class="callout-box">
                             <ul>
-                                <li><strong>No Cloud Servers:</strong> The app does not own or connect to any remote server to store your data.</li>
-                                <li><strong>100% Local Storage:</strong> All application data (such as history and templates) is saved securely on your device only.</li>
-                                <li><strong>No Ads:</strong> The app is completely free and ad-free to prevent any tracking of your usage.</li>
-                                <li><strong>No User Accounts:</strong> You do not need to register, provide an email, or create a password to use the app.</li>
+                                <li><strong>Minimal Data Collection:</strong> We process only the information required to keep your waking streak and active loop synced.</li>
+                                <li><strong>Secure Cloud Synchronization:</strong> All chat communications and wake-up logs are synced via SSL-encrypted Firebase cloud databases.</li>
+                                <li><strong>Verified Identity:</strong> Registration is secured through official Google Sign-In authentication.</li>
+                                <li><strong>Ad-Free Experience:</strong> The app is 100% free and contains no promotional tracking SDKs or advertisements.</li>
                             </ul>
                         </div>
                     </div>
 
                     <div class="section" id="en-data">
-                        <h2>Data We Collect</h2>
-                        <p>QuickChat does not collect any personally identifiable information. The only data processed is created by you and stored locally on your device:</p>
+                        <h2>Data We Process & Store</h2>
+                        <p>To run wake-up queues and chat rooms, FajrLoop processes the following details:</p>
                         <ul>
-                            <li><strong>Recent Chats:</strong> Phone numbers and timestamps of chats you opened recently, to help you quickly access them again.</li>
-                            <li><strong>Message Templates:</strong> Custom text templates you write and save for quick reuse.</li>
-                            <li><strong>App Preferences:</strong> Your selected theme preference (light/dark) and your default country code selection.</li>
+                            <li><strong>Identity Data:</strong> Display name and profile photo URL retrieved from your Google Account credentials.</li>
+                            <li><strong>Halqa (Circle) Records:</strong> Active circle identifier, invite code, and daily wake-up streak records.</li>
+                            <li><strong>Chat Logs:</strong> Text messages exchanged within the loop chat room to encourage waking.</li>
+                            <li><strong>Waking Status:</strong> Actual wake-up timestamps and challenge solution logs shared only with your active loop members.</li>
                         </ul>
                         <div class="callout-box">
-                            <p><strong>Note:</strong> We do not collect crash reports, use analytics software, or deploy any tracking cookies/SDKs.</p>
+                            <p><strong>Note on GPS Location:</strong> Location coordinates are stored locally on your device for calculation purposes and are never transmitted to any external servers.</p>
                         </div>
                     </div>
 
                     <div class="section" id="en-usage">
                         <h2>Data Usage</h2>
-                        <p>The locally stored data is used solely to provide the core app functions:</p>
+                        <p>Information processed by the app is utilized solely for core app functionalities:</p>
                         <ul>
-                            <li><strong>Generating Chat Links:</strong> We combine the country code and phone number to construct the official WhatsApp API link (https://wa.me/...) and launch it using your default browser/app.</li>
-                            <li><strong>Managing Templates & History:</strong> Displaying and allowing you to delete your history and templates directly inside the user interface.</li>
+                            <li><strong>Queue Management:</strong> Sequencing which circle member is tasked with waking the next user.</li>
+                            <li><strong>Streak Statistics:</strong> Aggregating waking scores and commitment metrics to motivate the group.</li>
+                            <li><strong>Communications:</strong> Rendering the secure internal loop chat room.</li>
                         </ul>
                     </div>
 
                     <div class="section" id="en-storage">
-                        <h2>Data Storage and Security</h2>
+                        <h2>Data Security & Storage</h2>
                         <div class="callout-box">
-                            <h3>Secure Local Storage</h3>
+                            <h3>Local and Cloud Protections</h3>
                             <ul>
-                                <li>Recent history and templates are stored locally using <strong>Hive</strong>, a fast, lightweight NoSQL database, secured by your mobile operating system.</li>
-                                <li>App theme and configurations are stored locally using <strong>SharedPreferences</strong>.</li>
-                                <li>This data never leaves your device and is never uploaded over the internet.</li>
+                                <li>Circle logs, chat logs, and status records are securely transmitted and synchronized using SSL-encrypted **Google Firebase** servers.</li>
+                                <li>Local parameters and startup memory caches are kept secure using Android's **SharedPreferences** utility.</li>
                             </ul>
                         </div>
                     </div>
 
                     <div class="section" id="en-sharing">
                         <h2>Data Sharing</h2>
-                        <div class="callout-box" style="border-left: 4px solid #ef4444;">
-                            <h3>Zero Sharing Policy</h3>
-                            <p>Because we do not collect or store your data on cloud servers, it is impossible for us to sell, lease, share, or disclose your information to any third party, advertising network, or marketing agency.</p>
+                        <div class="callout-box" style="border-left: 4px solid #FFD700;">
+                            <h3>Strict Zero-Third-Party Sharing Policy</h3>
+                            <p>We do not sell, rent, or lease your profile, chats, or status logs to marketing agencies or ad trackers. Your waking data, name, and profile image are exclusively shared with the circular loop members you explicitly joined.</p>
                         </div>
                     </div>
 
                     <div class="section" id="en-rights">
-                        <h2>User Rights & Control</h2>
-                        <p>You have absolute control over your data because it lives exclusively on your phone:</p>
+                        <h2>Account Deletion & Data Rights</h2>
+                        <p>You hold complete control over your cloud and local information:</p>
                         <ul>
-                            <li><strong>Delete History:</strong> You can clear individual logs or wipe the entire history inside the app interface.</li>
-                            <li><strong>Manage Templates:</strong> You can create, edit, or delete message templates at any time.</li>
-                            <li><strong>Clear All Data:</strong> You can go to your device Settings -> Apps -> QuickChat -> Storage -> "Clear Data" to wipe all templates and history instantly.</li>
-                            <li><strong>Uninstall:</strong> Uninstalling the application automatically deletes all locally cached data on the device.</li>
+                            <li><strong>Leave Circle:</strong> You can disassociate from your active loop anytime, which instantly updates the waking chain layout.</li>
+                            <li><strong>Account Deletion:</strong> The "Delete Account" button in Settings immediately wipes all your Firebase profile, chat, and status records.</li>
+                            <li><strong>Manual Purge Request:</strong> Email us directly to manually wipe your records within 24 hours.</li>
                         </ul>
                     </div>
 
                     <div class="section" id="en-permissions">
                         <h2>Required Permissions</h2>
-                        <p>The app requests the bare minimum permissions to operate:</p>
+                        <p>The app mandates specific authorizations for reliability:</p>
                         <ul>
-                            <li><strong>Internet Access:</strong> Required by the operating system to allow launching and redirecting to the official WhatsApp links.</li>
+                            <li><strong>Exact Alarm:</strong> Enabling precise wake-up alarms without system-enforced delay.</li>
+                            <li><strong>Notifications:</strong> Delivering circle alerts and chat notifications.</li>
+                            <li><strong>Ignore Battery Optimizations:</strong> Keeping the background alarm listeners safe from Android battery-saving policies.</li>
+                            <li><strong>System Overlay (Draw Over Apps):</strong> Displaying the wake-up challenge screen instantly over other screens during alarms.</li>
                         </ul>
-                    </div>
-
-                    <div class="section" id="en-disclaimer">
-                        <h2>Disclaimer and Affiliation</h2>
-                        <div class="callout-box">
-                            <p>QuickChat is an independent application. It is not affiliated, associated, authorized, endorsed by, or in any way officially connected with <strong>WhatsApp LLC</strong>, <strong>Meta Platforms, Inc.</strong>, or any of their subsidiaries or affiliates.</p>
-                            <p>The name "WhatsApp" is a registered trademark of its respective owners, and is used in this app only for descriptive and navigational purposes.</p>
-                        </div>
-                    </div>
-
-                    <div class="section" id="en-consent">
-                        <h2>Consent</h2>
-                        <p>By using QuickChat, you agree to this Privacy Policy and consent to the local storage of your history and templates on your device.</p>
-                        <p>To view our Terms of Use, please check the <a href="terms.html">Terms of Use</a> page.</p>
                     </div>
 
                     <div class="section" id="en-contact">
                         <h2>Contact Us</h2>
-                        <p>For any inquiries or complaints regarding privacy, please contact us through the following channels:</p>
+                        <p>For support or legal inquiries regarding your privacy:</p>
                         <div class="contact-grid">
                             <div class="contact-item">
-                                <div class="contact-item-label">Email / Technical Support</div>
+                                <div class="contact-item-label">Email / Tech Support</div>
                                 <div class="contact-item-value"><a href="mailto:s.bagomri@gmail.com">s.bagomri@gmail.com</a></div>
-                            </div>
-                            <div class="contact-item">
-                                <div class="contact-item-label">WhatsApp Support</div>
-                                <div class="contact-item-value"><a href="https://wa.me/967770727055" dir="ltr">+967 770727055</a></div>
                             </div>
                             <div class="contact-item">
                                 <div class="contact-item-label">Website</div>
                                 <div class="contact-item-value"><a href="https://www.bagomri.com" target="_blank">www.bagomri.com</a></div>
                             </div>
                             <div class="contact-item">
-                                <div class="contact-item-label">Address</div>
-                                <div class="contact-item-value">Hadhramout, Republic of Yemen</div>
+                                <div class="contact-item-label">Code Repository</div>
+                                <div class="contact-item-value"><a href="https://github.com/salehbagomri/fajrloop" target="_blank">fajrloop</a></div>
                             </div>
                         </div>
                     </div>
@@ -457,123 +423,69 @@
             </div>
         </div>
 
-        <div class="footer" id="arabicFooter">
-            <p>إصدار التطبيق: 1.0.0</p>
-            <p>آخر تحديث: يونيو 2026</p>
-            <p>كويك شات — تطبيق المراسلة المباشرة لواتساب</p>
-            <p><a href="terms.html">شروط الاستخدام</a> | <a href="delete-account.html">حذف البيانات</a> | <a href="child-safety-standards.html">سلامة الأطفال</a></p>
-            <p style="margin-top: 20px;">&copy; 2026 Saleh Bagomri - جميع الحقوق محفوظة</p>
-        </div>
-
-        <div class="footer en" id="englishFooter">
-            <p>App Version: 1.0.0</p>
-            <p>Last Updated: June 2026</p>
-            <p>QuickChat — Direct WhatsApp Messenger</p>
-            <p><a href="terms.html">Terms of Use</a> | <a href="delete-account.html">Data Deletion</a> | <a href="child-safety-standards.html">Child Safety</a></p>
-            <p style="margin-top: 20px;">&copy; 2026 Saleh Bagomri - All Rights Reserved</p>
+        <div class="footer">
+            <p>حلقة الفجر 2026 © جميع الحقوق محفوظة - All Rights Reserved</p>
+            <p>صُنع بحب في اليمن 🇾🇪 - Made with love in Yemen</p>
+            <p style="margin-top: 12px; font-size: 11px;"><a href="terms.html">شروط الاستخدام - Terms of Use</a> | <a href="delete-account.html">طلب حذف البيانات - Data Deletion</a> | <a href="child-safety-standards.html">سلامة الأطفال - Child Safety</a></p>
         </div>
     </div>
 
     <script>
         function showArabic() {
-            document.getElementById('arabicContent').style.display = 'block';
-            document.getElementById('englishContent').style.display = 'none';
-            document.getElementById('arabicSidebar').style.display = 'block';
-            document.getElementById('englishSidebar').style.display = 'none';
-            document.getElementById('arabicHeaderTitle').style.display = 'block';
-            document.getElementById('englishHeaderTitle').style.display = 'none';
-            document.getElementById('arabicFooter').style.display = 'block';
-            document.getElementById('englishFooter').style.display = 'none';
-
             document.getElementById('btnArabic').classList.add('active');
             document.getElementById('btnEnglish').classList.remove('active');
-            document.body.setAttribute('dir', 'rtl');
+            document.getElementById('arabicHeaderTitle').style.display = 'block';
+            document.getElementById('englishHeaderTitle').style.display = 'none';
+            document.getElementById('arabicSidebar').style.display = 'block';
+            document.getElementById('englishSidebar').style.display = 'none';
+            document.getElementById('arabicContent').style.display = 'block';
+            document.getElementById('englishContent').style.display = 'none';
+            document.documentElement.setAttribute('dir', 'rtl');
             document.documentElement.setAttribute('lang', 'ar');
-            updateActiveLinkOnLanguageChange();
         }
 
         function showEnglish() {
-            document.getElementById('arabicContent').style.display = 'none';
-            document.getElementById('englishContent').style.display = 'block';
-            document.getElementById('arabicSidebar').style.display = 'none';
-            document.getElementById('englishSidebar').style.display = 'block';
-            document.getElementById('arabicHeaderTitle').style.display = 'none';
-            document.getElementById('englishHeaderTitle').style.display = 'block';
-            document.getElementById('arabicFooter').style.display = 'none';
-            document.getElementById('englishFooter').style.display = 'block';
-
             document.getElementById('btnArabic').classList.remove('active');
             document.getElementById('btnEnglish').classList.add('active');
-            document.body.setAttribute('dir', 'ltr');
+            document.getElementById('arabicHeaderTitle').style.display = 'none';
+            document.getElementById('englishHeaderTitle').style.display = 'block';
+            document.getElementById('arabicSidebar').style.display = 'none';
+            document.getElementById('englishSidebar').style.display = 'block';
+            document.getElementById('arabicContent').style.display = 'none';
+            document.getElementById('englishContent').style.display = 'block';
+            document.documentElement.setAttribute('dir', 'ltr');
             document.documentElement.setAttribute('lang', 'en');
-            updateActiveLinkOnLanguageChange();
         }
 
-        const observerOptions = { root: null, rootMargin: '-10% 0px -70% 0px', threshold: 0 };
-        const observer = new IntersectionObserver((entries) => {
-            entries.forEach(entry => {
-                if (entry.isIntersecting) {
-                    const id = entry.target.getAttribute('id');
-                    if (id) {
-                        const isRtl = document.body.getAttribute('dir') === 'rtl';
-                        const prefix = isRtl ? 'ar-' : 'en-';
-                        if (!id.startsWith(prefix)) return;
-                        const activeSidebar = isRtl ? 'arabicSidebar' : 'englishSidebar';
-                        document.querySelectorAll(`#${activeSidebar} .sidebar-nav a`).forEach(a => a.classList.remove('active'));
-                        const currentLink = document.querySelector(`#${activeSidebar} .sidebar-nav a[href="#${id}"]`);
-                        if (currentLink) {
-                            currentLink.classList.add('active');
-                            if (window.innerWidth <= 768) {
-                                currentLink.scrollIntoView({ behavior: 'smooth', inline: 'center', block: 'nearest' });
-                            }
-                        }
-                    }
+        // Active state highlighter for sidebar navigation
+        const sections = document.querySelectorAll('.section');
+        const navLinksAr = document.querySelectorAll('#arabicSidebar .sidebar-nav a');
+        const navLinksEn = document.querySelectorAll('#englishSidebar .sidebar-nav a');
+
+        window.addEventListener('scroll', () => {
+            let current = '';
+            sections.forEach(section => {
+                const sectionTop = section.offsetTop;
+                const sectionHeight = section.clientHeight;
+                if (pageYOffset >= (sectionTop - 80)) {
+                    current = section.getAttribute('id');
                 }
             });
-        }, observerOptions);
-        document.querySelectorAll('.section').forEach(section => observer.observe(section));
 
-        function updateActiveLinkOnLanguageChange() {
-            const isRtl = document.body.getAttribute('dir') === 'rtl';
-            const prefix = isRtl ? 'ar-' : 'en-';
-            const activeSidebar = isRtl ? 'arabicSidebar' : 'englishSidebar';
-            const sections = Array.from(document.querySelectorAll('.section')).filter(s => s.id.startsWith(prefix));
-            let currentSection = sections[0];
-            let minDiff = Infinity;
-            sections.forEach(s => {
-                const rect = s.getBoundingClientRect();
-                const diff = Math.abs(rect.top);
-                if (diff < minDiff) { minDiff = diff; currentSection = s; }
-            });
-            if (currentSection) {
-                const id = currentSection.getAttribute('id');
-                document.querySelectorAll('.sidebar-nav a').forEach(a => a.classList.remove('active'));
-                const currentLink = document.querySelector(`#${activeSidebar} .sidebar-nav a[href="#${id}"]`);
-                if (currentLink) {
-                    currentLink.classList.add('active');
-                    if (window.innerWidth <= 768) {
-                        currentLink.scrollIntoView({ behavior: 'smooth', inline: 'center', block: 'nearest' });
-                    }
+            navLinksAr.forEach(link => {
+                link.classList.remove('active');
+                if (link.getAttribute('href') === '#' + current) {
+                    link.classList.add('active');
                 }
-            }
-        }
+            });
 
-        document.querySelectorAll('.sidebar-nav a').forEach(anchor => {
-            anchor.addEventListener('click', function(e) {
-                e.preventDefault();
-                const targetId = this.getAttribute('href');
-                const targetElement = document.querySelector(targetId);
-                if (targetElement) {
-                    targetElement.scrollIntoView({ behavior: 'smooth' });
-                    const isRtl = document.body.getAttribute('dir') === 'rtl';
-                    const activeSidebar = isRtl ? 'arabicSidebar' : 'englishSidebar';
-                    document.querySelectorAll(`#${activeSidebar} .sidebar-nav a`).forEach(a => a.classList.remove('active'));
-                    this.classList.add('active');
+            navLinksEn.forEach(link => {
+                link.classList.remove('active');
+                if (link.getAttribute('href') === '#' + current) {
+                    link.classList.add('active');
                 }
             });
         });
-
-        showArabic();
     </script>
 </body>
 </html>

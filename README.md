@@ -1,69 +1,39 @@
-# 📄 سياسة الخصوصية وشروط الاستخدام - Privacy Policy & Terms
+# FajrLoop Privacy & Terms
 
-## تطبيق كويك شات - QuickChat App
-### مراسلة واتساب مباشرة بدون حفظ الأرقام - Direct WhatsApp Messenger
+Official Privacy Policy, Terms of Service, Child Safety Standards, and Data Deletion guidelines for the FajrLoop Android application.
 
----
+![Version](https://img.shields.io/badge/version-1.0.0-blue)
+![Platform](https://img.shields.io/badge/platform-Web-orange)
+![License](https://img.shields.io/badge/license-Proprietary-red)
 
-### 🔗 عرض السياسة والشروط على الويب
-**View Online Web Version**
+## Overview
 
-👉 **[سياسة الخصوصية - Privacy Policy](index.html)**
-👉 **[شروط الاستخدام - Terms of Use](terms.html)**
-👉 **[حذف البيانات - Data Deletion](delete-account.html)**
-👉 **[سلامة الأطفال - Child Safety](child-safety-standards.html)**
+This repository hosts the static website files containing the legal agreements and compliance documentation required for the FajrLoop mobile application. These pages are served publicly via GitHub Pages to comply with Google Play Developer policies.
 
-🌐 **رابط الموقع على الويب - Web Link**: [https://salehbagomri.github.io/quickchat-privacy/](https://salehbagomri.github.io/quickchat-privacy/)
+## Online Web Versions
 
----
+- 📄 **[Privacy Policy](https://salehbagomri.github.io/fajrloop-privacy/)** — Information collection, Firebase usage, and permission details.
+- ⚖️ **[Terms of Use](https://salehbagomri.github.io/fajrloop-privacy/terms.html)** — Usage guidelines, user responsibilities, and constraints.
+- 🚪 **[Data Deletion Instructions](https://salehbagomri.github.io/fajrloop-privacy/delete-account.html)** — Steps to delete your account and personal data from our systems.
+- 🛡️ **[Child Safety Standards](https://salehbagomri.github.io/fajrloop-privacy/child-safety-standards.html)** — Policies regarding minors and safe digital environments.
 
-### 📱 عن التطبيق - About the App
+## Privacy Principles
 
-**كويك شات (QuickChat)** هو تطبيق محمول ذكي وخفيف يتيح لك مراسلة أي رقم واتساب مباشرة **دون الحاجة لحفظه** في جهات اتصالك. مثالي لأصحاب المتاجر الإلكترونية، فرق المبيعات، سائقي التوصيل، وأي شخص يحتاج لمراسلة أرقام جديدة يومياً بسرعة.
+FajrLoop is built with privacy and security at its core:
+- **No Advertisements:** The app contains zero ads and zero third-party marketing SDKs.
+- **Minimal Data Collection:** We only collect your display name, profile photo, and active waking state required for coordinating Fajr wake-up groups.
+- **Secure Cloud Sync:** Real-time loop sync, chat messages, and daily records are securely handled via encrypted Firebase Realtime Database and Firebase Authentication.
+- **No Third-Party Selling:** We never sell, rent, or share user data with any marketing or analytics corporations.
 
-**QuickChat** is a smart, lightweight mobile app that lets you message any WhatsApp number directly **without saving it** to your contacts. Perfect for online store owners, sales teams, delivery drivers, and anyone who contacts new numbers daily.
+## Technical Details
 
----
+- **Technology:** Pure HTML5, Tailwind CSS, Google Fonts, and Responsive Layouts.
+- **Hosting:** GitHub Pages.
+- **Target App Package:** `com.bagomri.fajrloop`
 
-### 🔐 الخصوصية أولاً - Privacy-First
+## Contact & Support
 
-نحن ملتزمون بحماية خصوصيتك وبياناتك الشخصية بشكل تام:
-
-We are committed to protecting your privacy and personal data completely:
-
-- ✅ **لا خوادم سحابية** - No Cloud Servers (100% Local database)
-- ✅ **لا إعلانات** - No Advertisements
-- ✅ **لا بيع للبيانات** - No Data Selling or Sharing
-- ✅ **لا برمجيات تتبع** - No Analytics or User Tracking
-- ✅ **شفافية مطلقة** - Complete Transparency
-
----
-
-### 🕐 البيانات المخزنة محلياً - Locally Cached Data
-
-- **سجل الأرقام الأخيرة** (Recent Chats) لتسهيل العودة إليها ومراسلتها مجدداً.
-- **قوالب الرسائل** (Templates) التي تقوم بإنشائها لتسهيل المراسلة بنقرة زر.
-- **تفضيلات التطبيق** (Theme and configurations) مثل رمز الدولة الافتراضي والمظهر.
-
-جميع هذه البيانات تُخزن على ذاكرة الهاتف الداخلية باستخدام قاعدة بيانات **Hive** المحلية المشفرة/المحمية بنظام تشغيل الجوال ولا يتم رفعها لأي مكان آخر.
-
----
-
-### 📞 التطوير والدعم الفني - Developer & Support
-
-- **تطوير وتصميم - Developed by**: صالح باقمري (Saleh Bagomri)
-- **البريد الإلكتروني - Email**: s.bagomri@gmail.com
-- **إنستغرام - Instagram**: [@salehbagomri](https://instagram.com/salehbagomri)
-- **مستودع الكود - Code Repository**: [github.com/salehbagomri/quickchat](https://github.com/salehbagomri/quickchat)
-
----
-
-### ⚖️ الامتثال والتبعية - Compliance & Disclaimer
-
-- التطبيق متوافق بالكامل مع سياسات متجر Google Play ومتجر Apple App Store.
-- **إخلاء مسؤولية**: كويك شات هو تطبيق مستقل ولا يتبع أو يرتبط رسمياً بشركة **WhatsApp LLC** أو شركة **Meta Platforms, Inc.**.
-
----
-
-**كويك شات 2026 © - جميع الحقوق محفوظة - All Rights Reserved**
-صُنع بحب في اليمن 🇾🇪 - Made with love in Yemen
+- **Developer:** Saleh Bagomri
+- **Website:** [www.bagomri.com](https://www.bagomri.com)
+- **Email:** s.bagomri@gmail.com
+- **Main Codebase:** [github.com/salehbagomri/fajrloop](https://github.com/salehbagomri/fajrloop)

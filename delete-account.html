@@ -3,22 +3,22 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="طلب مسح البيانات الشخصية والخيارات لتطبيق كويك شات - Data Deletion for QuickChat App">
+    <meta name="description" content="طلب مسح البيانات الشخصية والخيارات لتطبيق حلقة الفجر - Data Deletion for FajrLoop App">
     <meta name="author" content="Saleh Bagomri">
-    <title>طلب حذف البيانات - كويك شات | Data Deletion Request - QuickChat</title>
+    <title>طلب حذف البيانات - حلقة الفجر | Data Deletion Request - FajrLoop</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@300;400;500;600;700&display=swap" rel="stylesheet">
     <style>
         :root {
-            --primary-color: #075E54;
-            --secondary-color: #54656f;
-            --accent-color: #128C7E;
-            --accent-hover: #075E54;
-            --border-color: #e2e8f0;
-            --bg-color: #f4f7f6;
-            --surface-color: #ffffff;
-            --text-color: #111b21;
+            --primary-color: #FFD700; /* Gold */
+            --secondary-color: #B0B0C5;
+            --accent-color: #A855F7;
+            --accent-hover: #8B5CF6;
+            --border-color: #1E293B;
+            --bg-color: #07071B;
+            --surface-color: #131B2A;
+            --text-color: #FFFFFF;
             --sidebar-width: 240px;
         }
         * { margin: 0; padding: 0; box-sizing: border-box; }
@@ -43,7 +43,7 @@
         .header-title p { font-size: 14px; color: var(--secondary-color); }
         .language-toggle {
             display: inline-flex;
-            background: #e9ebea;
+            background: #1e293b;
             border: 1px solid var(--border-color);
             border-radius: 6px;
             padding: 3px;
@@ -64,7 +64,7 @@
         .language-toggle button.active {
             background: var(--surface-color);
             color: var(--primary-color);
-            box-shadow: 0 1px 3px rgba(0,0,0,0.08);
+            box-shadow: 0 1px 3px rgba(0,0,0,0.3);
         }
         .main-layout { display: flex; gap: 48px; }
         .sidebar { width: var(--sidebar-width); position: sticky; top: 40px; height: fit-content; flex-shrink: 0; }
@@ -90,8 +90,8 @@
             text-align: left;
         }
         .sidebar-nav a:hover { color: var(--primary-color); }
-        .sidebar-nav a.active { color: var(--accent-color); border-right-color: var(--accent-color); font-weight: 600; }
-        [dir="ltr"] .sidebar-nav a.active { border-left-color: var(--accent-color); }
+        .sidebar-nav a.active { color: var(--primary-color); border-right-color: var(--primary-color); font-weight: 600; }
+        [dir="ltr"] .sidebar-nav a.active { border-left-color: var(--primary-color); }
         .content-area { flex-grow: 1; max-width: 780px; }
         .section { margin-bottom: 56px; scroll-margin-top: 40px; }
         .section h2 {
@@ -103,33 +103,33 @@
             padding-bottom: 8px;
         }
         .section h3 { font-size: 15px; font-weight: 600; color: var(--primary-color); margin: 24px 0 10px; }
-        .section p { margin-bottom: 16px; font-size: 14px; color: var(--text-color); text-align: justify; }
+        .section p { margin-bottom: 16px; font-size: 14px; color: var(--secondary-color); text-align: justify; }
         .section ul { list-style: none; margin-bottom: 20px; }
         .section ul li {
             font-size: 14px;
             margin-bottom: 10px;
-            color: var(--text-color);
+            color: var(--secondary-color);
             position: relative;
             padding-right: 18px;
         }
         [dir="ltr"] .section ul li { padding-right: 0; padding-left: 18px; }
-        .section ul li::before { content: "•"; color: var(--accent-color); position: absolute; right: 0; top: 0; font-weight: bold; }
+        .section ul li::before { content: "•"; color: var(--primary-color); position: absolute; right: 0; top: 0; font-weight: bold; }
         [dir="ltr"] .section ul li::before { right: auto; left: 0; }
-        .section ul li strong { color: var(--primary-color); }
-        .callout-box { background: #fafafa; border: 1px solid var(--border-color); border-radius: 8px; padding: 24px; margin: 24px 0; }
+        .section ul li strong { color: var(--text-color); }
+        .callout-box { background: var(--surface-color); border: 1px solid var(--border-color); border-radius: 8px; padding: 24px; margin: 24px 0; }
         .callout-box h3 { margin-top: 0; font-size: 14px; font-weight: 600; color: var(--primary-color); margin-bottom: 12px; }
         .callout-box ul { margin-bottom: 0; }
-        .callout-box p { font-size: 14px; color: var(--text-color); margin-bottom: 12px; }
+        .callout-box p { font-size: 14px; color: var(--secondary-color); margin-bottom: 12px; }
         .callout-box p:last-child { margin-bottom: 0; }
         .contact-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px; margin-top: 20px; }
-        .contact-item { background: #fafafa; border: 1px solid var(--border-color); border-radius: 8px; padding: 16px; }
+        .contact-item { background: var(--surface-color); border: 1px solid var(--border-color); border-radius: 8px; padding: 16px; }
         .contact-item-label { font-size: 11px; font-weight: 600; text-transform: uppercase; color: var(--secondary-color); margin-bottom: 6px; letter-spacing: 0.5px; }
         .contact-item-value { font-size: 14px; color: var(--primary-color); font-weight: 500; word-break: break-all; }
-        .contact-item-value a { color: var(--accent-color); text-decoration: none; }
+        .contact-item-value a { color: var(--primary-color); text-decoration: none; }
         .contact-item-value a:hover { text-decoration: underline; }
         .footer { border-top: 1px solid var(--border-color); padding: 40px 0; margin-top: 80px; text-align: center; font-size: 13px; color: var(--secondary-color); }
         .footer p { margin-bottom: 6px; }
-        .footer a { color: var(--accent-color); text-decoration: none; }
+        .footer a { color: var(--primary-color); text-decoration: none; }
         .footer a:hover { text-decoration: underline; }
         .en { display: none; }
         @media (max-width: 768px) {
@@ -161,7 +161,7 @@
             .sidebar-nav::-webkit-scrollbar { display: none; }
             .sidebar-nav a { border-right: none; border-bottom: 2px solid transparent; margin-right: 0; padding: 6px 14px; white-space: nowrap; text-align: center; font-size: 13px; }
             [dir="ltr"] .sidebar-nav a { border-left: none; margin-left: 0; text-align: center; }
-            .sidebar-nav a.active { border-right-color: transparent; border-bottom-color: var(--accent-color); }
+            .sidebar-nav a.active { border-right-color: transparent; border-bottom-color: var(--primary-color); }
             .section { scroll-margin-top: 72px; }
         }
     </style>
@@ -170,14 +170,14 @@
     <div class="layout-wrapper">
         <div class="header">
             <div class="header-title" id="arabicHeaderTitle">
-                <h1>طلب حذف البيانات</h1>
-                <p>تطبيق كويك شات — Direct WhatsApp Messenger</p>
-                <p style="font-size: 12px; margin-top: 6px; color: var(--secondary-color);">آخر تحديث: يونيو 2026</p>
+                <h1>حلقة الفجر</h1>
+                <p>طلب حذف الحساب والبيانات — Data Deletion</p>
+                <p style="font-size: 12px; margin-top: 6px; color: var(--secondary-color);">آخر تحديث: يوليو 2026</p>
             </div>
             <div class="header-title en" id="englishHeaderTitle">
-                <h1>Data Deletion Request</h1>
-                <p>QuickChat App — Direct WhatsApp Messenger</p>
-                <p style="font-size: 12px; margin-top: 6px; color: var(--secondary-color);">Last Updated: June 2026</p>
+                <h1>FajrLoop</h1>
+                <p>Account & Data Deletion Request</p>
+                <p style="font-size: 12px; margin-top: 6px; color: var(--secondary-color);">Last Updated: July 2026</p>
             </div>
             <div class="language-toggle">
                 <button id="btnArabic" class="active" onclick="showArabic()">العربية</button>
@@ -188,286 +188,196 @@
         <div class="main-layout">
             <aside class="sidebar" id="arabicSidebar">
                 <nav class="sidebar-nav">
-                    <a href="#ar-intro" class="active">المقدمة</a>
-                    <a href="#ar-how">كيفية حذف البيانات</a>
-                    <a href="#ar-data">أنواع البيانات التي تُحذف</a>
-                    <a href="#ar-contact">الاتصال بنا</a>
+                    <a href="#ar-overview" class="active">نظرة عامة</a>
+                    <a href="#ar-methods">طرق الحذف المتاحة</a>
+                    <a href="#ar-retention">البيانات التي تُحذف</a>
+                    <a href="#ar-contact">طلب الحذف اليدوي</a>
                 </nav>
             </aside>
 
             <aside class="sidebar en" id="englishSidebar">
                 <nav class="sidebar-nav">
-                    <a href="#en-intro">Introduction</a>
-                    <a href="#en-how">How to Delete Your Data</a>
-                    <a href="#en-data">Data Types Deleted</a>
-                    <a href="#en-contact">Contact Us</a>
+                    <a href="#en-overview">Overview</a>
+                    <a href="#en-methods">Deletion Methods</a>
+                    <a href="#en-retention">Data We Delete</a>
+                    <a href="#en-contact">Manual Deletion</a>
                 </nav>
             </aside>
 
             <div class="content-area">
                 <!-- Arabic Version -->
                 <div class="content ar" id="arabicContent">
-                    <div class="section" id="ar-intro">
-                        <h2>المقدمة وحالة الحسابات</h2>
-                        <p>بما أن تطبيق <strong>كويك شات (QuickChat)</strong> يعتمد بالكامل على نظام <strong>الخصوصية أولاً</strong> وتخزين البيانات محلياً على جهازك، فإنه <strong>لا يتوفر لديه أي خوادم خارجية ولا يتطلب تسجيل حسابات أو مستخدمين</strong>.</p>
-                        <p>لذلك، فإنه لا يوجد أي حساب أو بيانات خاصة بك مخزنة على خوادمنا السحابية لنقوم بحذفها. تقع السيطرة الكاملة على البيانات المسجلة محلياً في يدك كلياً.</p>
+                    <div class="section" id="ar-overview">
+                        <h2>نظرة عامة</h2>
+                        <p>نحن نحترم حقك في الخصوصية والتحكم في بياناتك. يتيح تطبيق حلقة الفجر (FajrLoop) لجميع المستخدمين طلب حذف حساباتهم وبياناتهم المخزنة سحابياً بشكل فوري ونهائي من قاعدة البيانات دون شروط معقدة.</p>
                     </div>
 
-                    <div class="section" id="ar-how">
-                        <h2>كيفية حذف بياناتك الشخصية بالكامل</h2>
-                        <p>يمكنك في أي وقت حذف السجل وقوالب الرسائل والإعدادات الخاصة بك من هاتفك عبر إحدى الطرق التالية:</p>
+                    <div class="section" id="ar-methods">
+                        <h2>طرق حذف الحساب والبيانات</h2>
                         <div class="callout-box">
-                            <h3>الطريقة 1 — من داخل التطبيق</h3>
+                            <h3>1. الحذف الذاتي الفوري من داخل التطبيق (موصى به):</h3>
+                            <p>يمكنك حذف حسابك بكافة سجلاته مباشرة باتباع الخطوات التالية:</p>
                             <ul>
-                                <li><strong>لحذف السجل الأخير:</strong> افتح التطبيق، واذهب إلى قسم السجل، وانقر على أيقونة سلة المهملات لمسح السجل بأكمله أو لحذف أرقام محددة.</li>
-                                <li><strong>لحذف القوالب:</strong> اذهب لقسم قوالب الرسائل، واسحب القالب الذي ترغب بحذفه أو اضغط على زر الحذف الخاص به.</li>
+                                <li>افتح تطبيق <strong>حلقة الفجر</strong> واذهب إلى شاشة <strong>الإعدادات</strong>.</li>
+                                <li>انقر على خيار <strong>حذف الحساب</strong> (المكتوب باللون الأحمر).</li>
+                                <li>سيطلب منك التطبيق تأكيد القرار؛ بمجرد التأكيد، سيقوم النظام بمسح ملفك الشخصي وصورتك وسجل استيقاظك نهائياً من خوادم Firebase وتسجيل خروجك.</li>
                             </ul>
                         </div>
+
                         <div class="callout-box">
-                            <h3>الطريقة 2 — عبر إعدادات نظام تشغيل الجوال</h3>
+                            <h3>2. إلغاء التثبيت ومسح التخزين المحلي:</h3>
+                            <p>لمسح البيانات المخزنة محلياً على جوالك (مثل تفضيلات التطبيق والملفات المؤقتة):</p>
                             <ul>
-                                <li>اذهب إلى تطبيق <strong>الإعدادات (Settings)</strong> في هاتفك.</li>
-                                <li>اختر <strong>التطبيقات (Apps)</strong> أو إدارة التطبيقات.</li>
-                                <li>ابحث عن تطبيق <strong>QuickChat</strong> واضغط عليه.</li>
-                                <li>اختر <strong>مكان التخزين (Storage)</strong>.</li>
-                                <li>اضغط على <strong>مسح البيانات (Clear Data / Clear Storage)</strong>.</li>
-                                <li>بمجرد النقر، سيتم تدمير كافة السجلات والقوالب والإعدادات المحلية بشكل فوري ونهائي من هاتفك.</li>
-                            </ul>
-                        </div>
-                        <div class="callout-box">
-                            <h3>الطريقة 3 — إلغاء تثبيت التطبيق</h3>
-                            <ul>
-                                <li>اضغط مطولاً على أيقونة تطبيق كويك شات على شاشتك الرئيسية، ثم اختر <strong>إلغاء التثبيت (Uninstall)</strong>.</li>
-                                <li>سيقوم نظام التشغيل تلقائياً بمسح كافة الملفات وقواعد البيانات المحلية (Hive) المرتبطة بالتطبيق نهائياً.</li>
+                                <li>اذهب إلى إعدادات الهاتف ← التطبيقات ← <strong>FajrLoop</strong>.</li>
+                                <li>اختر <strong>مكان التخزين (Storage)</strong> ثم اضغط على <strong>مسح البيانات (Clear Data)</strong>.</li>
+                                <li>قم بإلغاء تثبيت التطبيق وسيتم تلقائياً إزالة كافة الملفات المحلية التابعة للتطبيق.</li>
                             </ul>
                         </div>
                     </div>
 
-                    <div class="section" id="ar-data">
-                        <h2>أنواع البيانات التي تُحذف نهائياً</h2>
-                        <p>عند حذف البيانات بالطرق المذكورة بالأعلى، سيتم مسح المعطيات التالية نهائياً:</p>
+                    <div class="section" id="ar-retention">
+                        <h2>ما هي البيانات التي سيتم حذفها؟</h2>
+                        <p>عند تأكيد حذف الحساب، ستقوم خوادمنا بحذف البيانات التالية فوراً وبشكل نهائي ولا يمكن استعادتها:</p>
                         <ul>
-                            <li>سجل الأرقام والتوقيتات التي تمت مراسلتها (Recent chats history).</li>
-                            <li>جميع القوالب النصية المخصصة التي قمت بإنشائها.</li>
-                            <li>تفضيلات التطبيق الخاصة بك (رمز الدولة الافتراضي والمظهر الداكن أو الفاتح).</li>
+                            <li>اسم المستخدم المعرف وصورته الشخصية المسجلة.</li>
+                            <li>سجل الاستيقاظ اليومي ونقاط الالتزام والتحديات المحلولة.</li>
+                            <li>ارتباطك بالحلقة الحالية (سيتم فك ارتباطك تلقائياً لكي لا تتأثر طوابير الاستيقاظ للبقية).</li>
+                            <li>جميع رسائل الدردشة التي قمت بإرسالها في غرفة المحادثة المشتركة.</li>
                         </ul>
                     </div>
 
                     <div class="section" id="ar-contact">
-                        <h2>الاتصال بنا</h2>
-                        <p>لأي استفسار أو شكوى بخصوص الخصوصية، يُرجى التواصل معنا عبر القنوات التالية:</p>
+                        <h2>طلب حذف البيانات يدوياً</h2>
+                        <p>إذا لم تكن تملك وصولاً للتطبيق أو واجهت أي مشكلة فنية، يمكنك طلب حذف بياناتك عبر مراسلتنا:</p>
                         <div class="contact-grid">
                             <div class="contact-item">
-                                <div class="contact-item-label">البريد الإلكتروني / الدعم الفني</div>
+                                <div class="contact-item-label">البريد الإلكتروني للطلبات</div>
                                 <div class="contact-item-value"><a href="mailto:s.bagomri@gmail.com">s.bagomri@gmail.com</a></div>
                             </div>
-                            <div class="contact-item">
-                                <div class="contact-item-label">الدعم عبر الواتساب</div>
-                                <div class="contact-item-value"><a href="https://wa.me/967770727055" dir="ltr">+967 770727055</a></div>
-                            </div>
-                            <div class="contact-item">
-                                <div class="contact-item-label">الموقع الإلكتروني</div>
-                                <div class="contact-item-value"><a href="https://www.bagomri.com" target="_blank">www.bagomri.com</a></div>
-                            </div>
-                            <div class="contact-item">
-                                <div class="contact-item-label">العنوان</div>
-                                <div class="contact-item-value">حضرموت، الجمهورية اليمنية</div>
-                            </div>
                         </div>
+                        <p style="margin-top: 16px;">يرجى مراسلتنا من البريد الإلكتروني (حساب Google) المرتبط بالحساب المطلوب حذفه، وسنؤكد لك إتمام عملية الحذف بالكامل في غضون 24 ساعة.</p>
                     </div>
                 </div>
 
                 <!-- English Version -->
                 <div class="content en" id="englishContent">
-                    <div class="section" id="en-intro">
-                        <h2>Introduction & Account Status</h2>
-                        <p>Because the <strong>QuickChat</strong> application operates on a strict <strong>Privacy-First</strong> policy and stores all configurations locally on your device, it <strong>does not use external servers and does not require account registration</strong>.</p>
-                        <p>Consequently, there are no user accounts or personal details stored on remote servers for us to delete. You hold absolute control over all data cached on your device.</p>
+                    <div class="section" id="en-overview">
+                        <h2>Overview</h2>
+                        <p>We respect your privacy and support your right to control your personal data. FajrLoop provides immediate, permanent, and unconditional deletion of all cloud accounts and synchronized database logs upon user request.</p>
                     </div>
 
-                    <div class="section" id="en-how">
-                        <h2>How to Permanently Delete Your Data</h2>
-                        <p>You can purge your recent history, custom templates, and settings from your device at any time using one of these methods:</p>
+                    <div class="section" id="en-methods">
+                        <h2>Deletion Methods</h2>
                         <div class="callout-box">
-                            <h3>Method 1 — Inside the App</h3>
+                            <h3>1. Instant Self-Deletion via App Settings (Recommended):</h3>
+                            <p>You can purge your profile data immediately inside the mobile interface:</p>
                             <ul>
-                                <li><strong>To clear recent chats:</strong> Open the app, navigate to the History section, and tap the trash can icon to wipe all logs or delete specific entries.</li>
-                                <li><strong>To clear templates:</strong> Go to the Templates tab, swipe to delete, or tap the delete button on any template.</li>
+                                <li>Open the <strong>FajrLoop</strong> app and navigate to <strong>Settings</strong>.</li>
+                                <li>Tap on <strong>Delete Account</strong> (marked in red).</li>
+                                <li>Confirm the deletion alert. The app will immediately purge your profile, status logs, and messages from our Firebase database and log you out.</li>
                             </ul>
                         </div>
+
                         <div class="callout-box">
-                            <h3>Method 2 — Via Mobile System Settings</h3>
+                            <h3>2. Cleansing Local Storage:</h3>
+                            <p>To wipe all locally cached configs from your device:</p>
                             <ul>
-                                <li>Open your phone's <strong>Settings</strong> app.</li>
-                                <li>Go to <strong>Apps</strong> or Application Manager.</li>
-                                <li>Find and select <strong>QuickChat</strong>.</li>
-                                <li>Tap on <strong>Storage</strong>.</li>
-                                <li>Tap <strong>Clear Data</strong> or <strong>Clear Storage</strong>.</li>
-                                <li>All local logs, templates, and options will be immediately and permanently destroyed.</li>
-                            </ul>
-                        </div>
-                        <div class="callout-box">
-                            <h3>Method 3 — Uninstalling the App</h3>
-                            <ul>
-                                <li>Tap and hold the QuickChat icon on your device's home screen or app drawer, then select <strong>Uninstall</strong>.</li>
-                                <li>The operating system will automatically wipe all local files and databases (Hive) associated with the app.</li>
+                                <li>Navigate to device Settings -> Apps -> <strong>FajrLoop</strong>.</li>
+                                <li>Select <strong>Storage</strong> and click on <strong>Clear Data</strong>.</li>
+                                <li>Uninstall the application to completely wipe local file registries.</li>
                             </ul>
                         </div>
                     </div>
 
-                    <div class="section" id="en-data">
-                        <h2>Data Types Deleted</h2>
-                        <p>Performing any of the steps above will permanently erase the following locally stored data points:</p>
+                    <div class="section" id="en-retention">
+                        <h2>What Data is Deleted?</h2>
+                        <p>Confirming deletion instantly and permanently purges the following records from our database:</p>
                         <ul>
-                            <li>Your history log of recently messaged phone numbers and timestamps.</li>
-                            <li>All custom message templates you created.</li>
-                            <li>App options (default country code, and theme configuration).</li>
+                            <li>Your Google-authenticated profile name and picture URL.</li>
+                            <li>Waking logs, streak metrics, and resolved challenge stamps.</li>
+                            <li>Circle association metadata (disassociating you from your active loop to prevent queue disruption).</li>
+                            <li>All chat messages sent by you within your active loop.</li>
                         </ul>
                     </div>
 
                     <div class="section" id="en-contact">
-                        <h2>Contact Us</h2>
-                        <p>For any inquiries or complaints regarding privacy, please contact us through the following channels:</p>
+                        <h2>Request Manual Data Deletion</h2>
+                        <p>If you lack access to the app or need manual technical help, request deletion via support:</p>
                         <div class="contact-grid">
                             <div class="contact-item">
-                                <div class="contact-item-label">Email / Technical Support</div>
+                                <div class="contact-item-label">Request Email</div>
                                 <div class="contact-item-value"><a href="mailto:s.bagomri@gmail.com">s.bagomri@gmail.com</a></div>
                             </div>
-                            <div class="contact-item">
-                                <div class="contact-item-label">WhatsApp Support</div>
-                                <div class="contact-item-value"><a href="https://wa.me/967770727055" dir="ltr">+967 770727055</a></div>
-                            </div>
-                            <div class="contact-item">
-                                <div class="contact-item-label">Website</div>
-                                <div class="contact-item-value"><a href="https://www.bagomri.com" target="_blank">www.bagomri.com</a></div>
-                            </div>
-                            <div class="contact-item">
-                                <div class="contact-item-label">Address</div>
-                                <div class="contact-item-value">Hadhramout, Republic of Yemen</div>
-                            </div>
                         </div>
+                        <p style="margin-top: 16px;">Please email us using the same Google email address associated with your FajrLoop account. We will process and confirm deletion within 24 hours.</p>
                     </div>
                 </div>
             </div>
         </div>
 
-        <div class="footer" id="arabicFooter">
-            <p>إصدار التطبيق: 1.0.0</p>
-            <p>آخر تحديث: يونيو 2026</p>
-            <p>كويك شات — تطبيق المراسلة المباشرة لواتساب</p>
-            <p><a href="index.html">سياسة الخصوصية</a> | <a href="terms.html">شروط الاستخدام</a> | <a href="child-safety-standards.html">سلامة الأطفال</a></p>
-            <p style="margin-top: 20px;">&copy; 2026 Saleh Bagomri - جميع الحقوق محفوظة</p>
-        </div>
-
-        <div class="footer en" id="englishFooter">
-            <p>App Version: 1.0.0</p>
-            <p>Last Updated: June 2026</p>
-            <p>QuickChat — Direct WhatsApp Messenger</p>
-            <p><a href="index.html">Privacy Policy</a> | <a href="terms.html">Terms of Use</a> | <a href="child-safety-standards.html">Child Safety</a></p>
-            <p style="margin-top: 20px;">&copy; 2026 Saleh Bagomri - All Rights Reserved</p>
+        <div class="footer">
+            <p>حلقة الفجر 2026 © جميع الحقوق محفوظة - All Rights Reserved</p>
+            <p>صُنع بحب في اليمن 🇾🇪 - Made with love in Yemen</p>
+            <p style="margin-top: 12px; font-size: 11px;"><a href="index.html">سياسة الخصوصية - Privacy Policy</a> | <a href="terms.html">شروط الاستخدام - Terms of Use</a> | <a href="child-safety-standards.html">سلامة الأطفال - Child Safety</a></p>
         </div>
     </div>
 
     <script>
         function showArabic() {
-            document.getElementById('arabicContent').style.display = 'block';
-            document.getElementById('englishContent').style.display = 'none';
-            document.getElementById('arabicSidebar').style.display = 'block';
-            document.getElementById('englishSidebar').style.display = 'none';
-            document.getElementById('arabicHeaderTitle').style.display = 'block';
-            document.getElementById('englishHeaderTitle').style.display = 'none';
-            document.getElementById('arabicFooter').style.display = 'block';
-            document.getElementById('englishFooter').style.display = 'none';
-
             document.getElementById('btnArabic').classList.add('active');
             document.getElementById('btnEnglish').classList.remove('active');
-            document.body.setAttribute('dir', 'rtl');
+            document.getElementById('arabicHeaderTitle').style.display = 'block';
+            document.getElementById('englishHeaderTitle').style.display = 'none';
+            document.getElementById('arabicSidebar').style.display = 'block';
+            document.getElementById('englishSidebar').style.display = 'none';
+            document.getElementById('arabicContent').style.display = 'block';
+            document.getElementById('englishContent').style.display = 'none';
+            document.documentElement.setAttribute('dir', 'rtl');
             document.documentElement.setAttribute('lang', 'ar');
-            updateActiveLinkOnLanguageChange();
         }
 
         function showEnglish() {
-            document.getElementById('arabicContent').style.display = 'none';
-            document.getElementById('englishContent').style.display = 'block';
-            document.getElementById('arabicSidebar').style.display = 'none';
-            document.getElementById('englishSidebar').style.display = 'block';
-            document.getElementById('arabicHeaderTitle').style.display = 'none';
-            document.getElementById('englishHeaderTitle').style.display = 'block';
-            document.getElementById('arabicFooter').style.display = 'none';
-            document.getElementById('englishFooter').style.display = 'block';
-
             document.getElementById('btnArabic').classList.remove('active');
             document.getElementById('btnEnglish').classList.add('active');
-            document.body.setAttribute('dir', 'ltr');
+            document.getElementById('arabicHeaderTitle').style.display = 'none';
+            document.getElementById('englishHeaderTitle').style.display = 'block';
+            document.getElementById('arabicSidebar').style.display = 'none';
+            document.getElementById('englishSidebar').style.display = 'block';
+            document.getElementById('arabicContent').style.display = 'none';
+            document.getElementById('englishContent').style.display = 'block';
+            document.documentElement.setAttribute('dir', 'ltr');
             document.documentElement.setAttribute('lang', 'en');
-            updateActiveLinkOnLanguageChange();
         }
 
-        const observerOptions = { root: null, rootMargin: '-10% 0px -70% 0px', threshold: 0 };
-        const observer = new IntersectionObserver((entries) => {
-            entries.forEach(entry => {
-                if (entry.isIntersecting) {
-                    const id = entry.target.getAttribute('id');
-                    if (id) {
-                        const isRtl = document.body.getAttribute('dir') === 'rtl';
-                        const prefix = isRtl ? 'ar-' : 'en-';
-                        if (!id.startsWith(prefix)) return;
-                        const activeSidebar = isRtl ? 'arabicSidebar' : 'englishSidebar';
-                        document.querySelectorAll(`#${activeSidebar} .sidebar-nav a`).forEach(a => a.classList.remove('active'));
-                        const currentLink = document.querySelector(`#${activeSidebar} .sidebar-nav a[href="#${id}"]`);
-                        if (currentLink) {
-                            currentLink.classList.add('active');
-                            if (window.innerWidth <= 768) {
-                                currentLink.scrollIntoView({ behavior: 'smooth', inline: 'center', block: 'nearest' });
-                            }
-                        }
-                    }
+        // Active state highlighter for sidebar navigation
+        const sections = document.querySelectorAll('.section');
+        const navLinksAr = document.querySelectorAll('#arabicSidebar .sidebar-nav a');
+        const navLinksEn = document.querySelectorAll('#englishSidebar .sidebar-nav a');
+
+        window.addEventListener('scroll', () => {
+            let current = '';
+            sections.forEach(section => {
+                const sectionTop = section.offsetTop;
+                const sectionHeight = section.clientHeight;
+                if (pageYOffset >= (sectionTop - 80)) {
+                    current = section.getAttribute('id');
                 }
             });
-        }, observerOptions);
-        document.querySelectorAll('.section').forEach(section => observer.observe(section));
 
-        function updateActiveLinkOnLanguageChange() {
-            const isRtl = document.body.getAttribute('dir') === 'rtl';
-            const prefix = isRtl ? 'ar-' : 'en-';
-            const activeSidebar = isRtl ? 'arabicSidebar' : 'englishSidebar';
-            const sections = Array.from(document.querySelectorAll('.section')).filter(s => s.id.startsWith(prefix));
-            let currentSection = sections[0];
-            let minDiff = Infinity;
-            sections.forEach(s => {
-                const rect = s.getBoundingClientRect();
-                const diff = Math.abs(rect.top);
-                if (diff < minDiff) { minDiff = diff; currentSection = s; }
-            });
-            if (currentSection) {
-                const id = currentSection.getAttribute('id');
-                document.querySelectorAll('.sidebar-nav a').forEach(a => a.classList.remove('active'));
-                const currentLink = document.querySelector(`#${activeSidebar} .sidebar-nav a[href="#${id}"]`);
-                if (currentLink) {
-                    currentLink.classList.add('active');
-                    if (window.innerWidth <= 768) {
-                        currentLink.scrollIntoView({ behavior: 'smooth', inline: 'center', block: 'nearest' });
-                    }
+            navLinksAr.forEach(link => {
+                link.classList.remove('active');
+                if (link.getAttribute('href') === '#' + current) {
+                    link.classList.add('active');
                 }
-            }
-        }
+            });
 
-        document.querySelectorAll('.sidebar-nav a').forEach(anchor => {
-            anchor.addEventListener('click', function(e) {
-                e.preventDefault();
-                const targetId = this.getAttribute('href');
-                const targetElement = document.querySelector(targetId);
-                if (targetElement) {
-                    targetElement.scrollIntoView({ behavior: 'smooth' });
-                    const isRtl = document.body.getAttribute('dir') === 'rtl';
-                    const activeSidebar = isRtl ? 'arabicSidebar' : 'englishSidebar';
-                    document.querySelectorAll(`#${activeSidebar} .sidebar-nav a`).forEach(a => a.classList.remove('active'));
-                    this.classList.add('active');
+            navLinksEn.forEach(link => {
+                link.classList.remove('active');
+                if (link.getAttribute('href') === '#' + current) {
+                    link.classList.add('active');
                 }
             });
         });
-
-        showArabic();
     </script>
 </body>
 </html>
